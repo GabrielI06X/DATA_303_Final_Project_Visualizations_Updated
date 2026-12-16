@@ -1,0 +1,3032 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_012bc75ad9b430a72542d620b93e691a {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_012bc75ad9b430a72542d620b93e691a" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_012bc75ad9b430a72542d620b93e691a = L.map(
+                "map_012bc75ad9b430a72542d620b93e691a",
+                {
+                    center: [39.8283, -98.5795],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 4,
+  "zoomControl": true,
+  "preferCanvas": false,
+  "name": "Esri World Imagery",
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_2d47ec6592fb3991fccc8b96901d9800 = L.tileLayer(
+                "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
+                {
+  "minZoom": 0,
+  "maxZoom": 18,
+  "maxNativeZoom": 18,
+  "noWrap": false,
+  "attribution": "Esri.WorldImagery",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_2d47ec6592fb3991fccc8b96901d9800.addTo(map_012bc75ad9b430a72542d620b93e691a);
+        
+    
+            var feature_group_a5db9518917af138ee3507c00287a647 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var circle_marker_2d643ac132cb579bf781f28042629d8c = L.circleMarker(
+                [46.2492816356, -63.1313251156],
+                {"bubblingMouseEvents": true, "color": "cornflowerblue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "cornflowerblue", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_a5db9518917af138ee3507c00287a647);
+        
+    
+        var popup_361b6f8038a4088d3abc9d9b273bb328 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_95c774870a4e82abbf6dcb544d8e91d3 = $(`<div id="html_95c774870a4e82abbf6dcb544d8e91d3" style="width: 100.0%; height: 100.0%;">Charlottetown, Prince Edward Island (Canada)<br>Mean Diurnal Temp. Range: 8.50 °C</div>`)[0];
+                popup_361b6f8038a4088d3abc9d9b273bb328.setContent(html_95c774870a4e82abbf6dcb544d8e91d3);
+            
+        
+
+        circle_marker_2d643ac132cb579bf781f28042629d8c.bindPopup(popup_361b6f8038a4088d3abc9d9b273bb328)
+        ;
+
+        
+    
+    
+            circle_marker_2d643ac132cb579bf781f28042629d8c.bindTooltip(
+                `<div>
+                     Charlottetown, Prince Edward Island (Canada)<br>Mean Diurnal Temp. Range: 8.50 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_7ee16f08908985b32b7e0c9b03c783a6 = L.circleMarker(
+                [44.6500252473, -63.6000045183],
+                {"bubblingMouseEvents": true, "color": "cornflowerblue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "cornflowerblue", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_a5db9518917af138ee3507c00287a647);
+        
+    
+        var popup_ca0fd6fd30d5fd7c0b0c33339021e34a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_44dde4a2ecededead720ce9c6ff143eb = $(`<div id="html_44dde4a2ecededead720ce9c6ff143eb" style="width: 100.0%; height: 100.0%;">Halifax, Nova Scotia (Canada)<br>Mean Diurnal Temp. Range: 8.22 °C</div>`)[0];
+                popup_ca0fd6fd30d5fd7c0b0c33339021e34a.setContent(html_44dde4a2ecededead720ce9c6ff143eb);
+            
+        
+
+        circle_marker_7ee16f08908985b32b7e0c9b03c783a6.bindPopup(popup_ca0fd6fd30d5fd7c0b0c33339021e34a)
+        ;
+
+        
+    
+    
+            circle_marker_7ee16f08908985b32b7e0c9b03c783a6.bindTooltip(
+                `<div>
+                     Halifax, Nova Scotia (Canada)<br>Mean Diurnal Temp. Range: 8.22 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_3881e4f59f7e4139933f954f4ea294e3 = L.circleMarker(
+                [46.8399690949, -71.2456101905],
+                {"bubblingMouseEvents": true, "color": "cornflowerblue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "cornflowerblue", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_a5db9518917af138ee3507c00287a647);
+        
+    
+        var popup_c19060299e6ea6993f9696fe00e5bcd6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b02aba01e5d1a57423287a13420cbac8 = $(`<div id="html_b02aba01e5d1a57423287a13420cbac8" style="width: 100.0%; height: 100.0%;">Quebec City, Québec (Canada)<br>Mean Diurnal Temp. Range: 8.60 °C</div>`)[0];
+                popup_c19060299e6ea6993f9696fe00e5bcd6.setContent(html_b02aba01e5d1a57423287a13420cbac8);
+            
+        
+
+        circle_marker_3881e4f59f7e4139933f954f4ea294e3.bindPopup(popup_c19060299e6ea6993f9696fe00e5bcd6)
+        ;
+
+        
+    
+    
+            circle_marker_3881e4f59f7e4139933f954f4ea294e3.bindTooltip(
+                `<div>
+                     Quebec City, Québec (Canada)<br>Mean Diurnal Temp. Range: 8.60 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ed20b322d918203331c1bbfab943508a = L.circleMarker(
+                [47.5849882193, -52.6810069189],
+                {"bubblingMouseEvents": true, "color": "cornflowerblue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "cornflowerblue", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_a5db9518917af138ee3507c00287a647);
+        
+    
+        var popup_dcd1522330704345d575aa79a7d20e5b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_398be6e6102dd7ac7df45dd29fabcfca = $(`<div id="html_398be6e6102dd7ac7df45dd29fabcfca" style="width: 100.0%; height: 100.0%;">St. John's, Newfoundland and Labrador (Canada)<br>Mean Diurnal Temp. Range: 7.25 °C</div>`)[0];
+                popup_dcd1522330704345d575aa79a7d20e5b.setContent(html_398be6e6102dd7ac7df45dd29fabcfca);
+            
+        
+
+        circle_marker_ed20b322d918203331c1bbfab943508a.bindPopup(popup_dcd1522330704345d575aa79a7d20e5b)
+        ;
+
+        
+    
+    
+            circle_marker_ed20b322d918203331c1bbfab943508a.bindTooltip(
+                `<div>
+                     St. John's, Newfoundland and Labrador (Canada)<br>Mean Diurnal Temp. Range: 7.25 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_9c614b1ade446bf4c15f053e3e8cb5a4 = L.circleMarker(
+                [43.6999798778, -79.4200207944],
+                {"bubblingMouseEvents": true, "color": "cornflowerblue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "cornflowerblue", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_a5db9518917af138ee3507c00287a647);
+        
+    
+        var popup_aca35e41591aea965fc7d53d66205e20 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bfe7a16453d0fa5d687a9908d03b5260 = $(`<div id="html_bfe7a16453d0fa5d687a9908d03b5260" style="width: 100.0%; height: 100.0%;">Toronto, Ontario (Canada)<br>Mean Diurnal Temp. Range: 7.71 °C</div>`)[0];
+                popup_aca35e41591aea965fc7d53d66205e20.setContent(html_bfe7a16453d0fa5d687a9908d03b5260);
+            
+        
+
+        circle_marker_9c614b1ade446bf4c15f053e3e8cb5a4.bindPopup(popup_aca35e41591aea965fc7d53d66205e20)
+        ;
+
+        
+    
+    
+            circle_marker_9c614b1ade446bf4c15f053e3e8cb5a4.bindTooltip(
+                `<div>
+                     Toronto, Ontario (Canada)<br>Mean Diurnal Temp. Range: 7.71 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_089e2eb770362db5d48844237208fc15 = L.circleMarker(
+                [48.4332826936, -123.350000856],
+                {"bubblingMouseEvents": true, "color": "cornflowerblue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "cornflowerblue", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_a5db9518917af138ee3507c00287a647);
+        
+    
+        var popup_82380571dadf9931e094bcf94f42c4c6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_69010deacefc2ac8ddbf1fbbcd6d58a8 = $(`<div id="html_69010deacefc2ac8ddbf1fbbcd6d58a8" style="width: 100.0%; height: 100.0%;">Victoria, British Columbia (Canada)<br>Mean Diurnal Temp. Range: 6.52 °C</div>`)[0];
+                popup_82380571dadf9931e094bcf94f42c4c6.setContent(html_69010deacefc2ac8ddbf1fbbcd6d58a8);
+            
+        
+
+        circle_marker_089e2eb770362db5d48844237208fc15.bindPopup(popup_82380571dadf9931e094bcf94f42c4c6)
+        ;
+
+        
+    
+    
+            circle_marker_089e2eb770362db5d48844237208fc15.bindTooltip(
+                `<div>
+                     Victoria, British Columbia (Canada)<br>Mean Diurnal Temp. Range: 6.52 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_54cc75204c312dd1793d504e7e6d5cb2 = L.circleMarker(
+                [49.8829874869, -97.1659918638],
+                {"bubblingMouseEvents": true, "color": "cornflowerblue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "cornflowerblue", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_a5db9518917af138ee3507c00287a647);
+        
+    
+        var popup_8e67f510e60cbd305d89263fd07ace06 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_66c3c2680abb0b7b2cab0c584207f734 = $(`<div id="html_66c3c2680abb0b7b2cab0c584207f734" style="width: 100.0%; height: 100.0%;">Winnipeg, Manitoba (Canada)<br>Mean Diurnal Temp. Range: 9.25 °C</div>`)[0];
+                popup_8e67f510e60cbd305d89263fd07ace06.setContent(html_66c3c2680abb0b7b2cab0c584207f734);
+            
+        
+
+        circle_marker_54cc75204c312dd1793d504e7e6d5cb2.bindPopup(popup_8e67f510e60cbd305d89263fd07ace06)
+        ;
+
+        
+    
+    
+            circle_marker_54cc75204c312dd1793d504e7e6d5cb2.bindTooltip(
+                `<div>
+                     Winnipeg, Manitoba (Canada)<br>Mean Diurnal Temp. Range: 9.25 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_51d09a9fe5a6ad27859692a2c0348881 = L.circleMarker(
+                [62.4420141796, -114.396981447],
+                {"bubblingMouseEvents": true, "color": "cornflowerblue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "cornflowerblue", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_a5db9518917af138ee3507c00287a647);
+        
+    
+        var popup_4dd9ffa291eb745b9b7473b46e571a6f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f0b167e3b59f003ed4ed356d454260d4 = $(`<div id="html_f0b167e3b59f003ed4ed356d454260d4" style="width: 100.0%; height: 100.0%;">Yellowknife, Northwest Territories (Canada)<br>Mean Diurnal Temp. Range: 6.15 °C</div>`)[0];
+                popup_4dd9ffa291eb745b9b7473b46e571a6f.setContent(html_f0b167e3b59f003ed4ed356d454260d4);
+            
+        
+
+        circle_marker_51d09a9fe5a6ad27859692a2c0348881.bindPopup(popup_4dd9ffa291eb745b9b7473b46e571a6f)
+        ;
+
+        
+    
+    
+            circle_marker_51d09a9fe5a6ad27859692a2c0348881.bindTooltip(
+                `<div>
+                     Yellowknife, Northwest Territories (Canada)<br>Mean Diurnal Temp. Range: 6.15 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_60f48f93482e5f3c9426dc69fe1a2fb8 = L.circleMarker(
+                [20.9666388133, -89.6166335467],
+                {"bubblingMouseEvents": true, "color": "cornflowerblue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "cornflowerblue", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_a5db9518917af138ee3507c00287a647);
+        
+    
+        var popup_8c3c70f79cd82b0fee87442e6a132e9a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6a4c86ec356d327106b4b1c0e796fd79 = $(`<div id="html_6a4c86ec356d327106b4b1c0e796fd79" style="width: 100.0%; height: 100.0%;">Mérida, Yucatán (Mexico)<br>Mean Diurnal Temp. Range: 9.05 °C</div>`)[0];
+                popup_8c3c70f79cd82b0fee87442e6a132e9a.setContent(html_6a4c86ec356d327106b4b1c0e796fd79);
+            
+        
+
+        circle_marker_60f48f93482e5f3c9426dc69fe1a2fb8.bindPopup(popup_8c3c70f79cd82b0fee87442e6a132e9a)
+        ;
+
+        
+    
+    
+            circle_marker_60f48f93482e5f3c9426dc69fe1a2fb8.bindTooltip(
+                `<div>
+                     Mérida, Yucatán (Mexico)<br>Mean Diurnal Temp. Range: 9.05 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b86e9f61f04ae6dd83b64050f4343730 = L.circleMarker(
+                [17.99997235, -92.899973187],
+                {"bubblingMouseEvents": true, "color": "cornflowerblue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "cornflowerblue", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_a5db9518917af138ee3507c00287a647);
+        
+    
+        var popup_797109d5f1924115c7acfd091eb3a962 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_58169bc28155cccdbf0667214c414316 = $(`<div id="html_58169bc28155cccdbf0667214c414316" style="width: 100.0%; height: 100.0%;">Villahermosa, Tabasco (Mexico)<br>Mean Diurnal Temp. Range: 9.72 °C</div>`)[0];
+                popup_797109d5f1924115c7acfd091eb3a962.setContent(html_58169bc28155cccdbf0667214c414316);
+            
+        
+
+        circle_marker_b86e9f61f04ae6dd83b64050f4343730.bindPopup(popup_797109d5f1924115c7acfd091eb3a962)
+        ;
+
+        
+    
+    
+            circle_marker_b86e9f61f04ae6dd83b64050f4343730.bindTooltip(
+                `<div>
+                     Villahermosa, Tabasco (Mexico)<br>Mean Diurnal Temp. Range: 9.72 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a79999bacc342f88858e75247ce0576f = L.circleMarker(
+                [44.3105627635, -69.7799890561],
+                {"bubblingMouseEvents": true, "color": "cornflowerblue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "cornflowerblue", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_a5db9518917af138ee3507c00287a647);
+        
+    
+        var popup_ee07476eb255a0d9c92b917240e1fdf4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0c4561e20a5e95a9a7a8bb8b09355405 = $(`<div id="html_0c4561e20a5e95a9a7a8bb8b09355405" style="width: 100.0%; height: 100.0%;">Augusta, Maine (United States of America)<br>Mean Diurnal Temp. Range: 9.73 °C</div>`)[0];
+                popup_ee07476eb255a0d9c92b917240e1fdf4.setContent(html_0c4561e20a5e95a9a7a8bb8b09355405);
+            
+        
+
+        circle_marker_a79999bacc342f88858e75247ce0576f.bindPopup(popup_ee07476eb255a0d9c92b917240e1fdf4)
+        ;
+
+        
+    
+    
+            circle_marker_a79999bacc342f88858e75247ce0576f.bindTooltip(
+                `<div>
+                     Augusta, Maine (United States of America)<br>Mean Diurnal Temp. Range: 9.73 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_7389a9bef101bda3a9bbe322396a4958 = L.circleMarker(
+                [42.3299601431, -71.0700136736],
+                {"bubblingMouseEvents": true, "color": "cornflowerblue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "cornflowerblue", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_a5db9518917af138ee3507c00287a647);
+        
+    
+        var popup_e043f263d1f102a67887af5b7f7a5282 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_df86f6dca46eb81af75545842b8f061a = $(`<div id="html_df86f6dca46eb81af75545842b8f061a" style="width: 100.0%; height: 100.0%;">Boston, Massachusetts (United States of America)<br>Mean Diurnal Temp. Range: 8.51 °C</div>`)[0];
+                popup_e043f263d1f102a67887af5b7f7a5282.setContent(html_df86f6dca46eb81af75545842b8f061a);
+            
+        
+
+        circle_marker_7389a9bef101bda3a9bbe322396a4958.bindPopup(popup_e043f263d1f102a67887af5b7f7a5282)
+        ;
+
+        
+    
+    
+            circle_marker_7389a9bef101bda3a9bbe322396a4958.bindTooltip(
+                `<div>
+                     Boston, Massachusetts (United States of America)<br>Mean Diurnal Temp. Range: 8.51 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_3cb1f5936166762c4685eb7c8f903cff = L.circleMarker(
+                [21.3068764435, -157.857997886],
+                {"bubblingMouseEvents": true, "color": "cornflowerblue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "cornflowerblue", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_a5db9518917af138ee3507c00287a647);
+        
+    
+        var popup_4f69f83dc83c4c37adb28bf49b4ef0dd = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a9d5c90ee2b43567b7e9fbcb8306d7a6 = $(`<div id="html_a9d5c90ee2b43567b7e9fbcb8306d7a6" style="width: 100.0%; height: 100.0%;">Honolulu, Hawaii (United States of America)<br>Mean Diurnal Temp. Range: 7.51 °C</div>`)[0];
+                popup_4f69f83dc83c4c37adb28bf49b4ef0dd.setContent(html_a9d5c90ee2b43567b7e9fbcb8306d7a6);
+            
+        
+
+        circle_marker_3cb1f5936166762c4685eb7c8f903cff.bindPopup(popup_4f69f83dc83c4c37adb28bf49b4ef0dd)
+        ;
+
+        
+    
+    
+            circle_marker_3cb1f5936166762c4685eb7c8f903cff.bindTooltip(
+                `<div>
+                     Honolulu, Hawaii (United States of America)<br>Mean Diurnal Temp. Range: 7.51 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b67ca2eeec5d5a9570ccc44acfef4201 = L.circleMarker(
+                [58.3141266064, -134.419996991],
+                {"bubblingMouseEvents": true, "color": "cornflowerblue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "cornflowerblue", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_a5db9518917af138ee3507c00287a647);
+        
+    
+        var popup_9b71f6823c8deab41479f44b9d12c0db = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2008d7784cc824d98a16a513ff155566 = $(`<div id="html_2008d7784cc824d98a16a513ff155566" style="width: 100.0%; height: 100.0%;">Juneau, Alaska (United States of America)<br>Mean Diurnal Temp. Range: 7.07 °C</div>`)[0];
+                popup_9b71f6823c8deab41479f44b9d12c0db.setContent(html_2008d7784cc824d98a16a513ff155566);
+            
+        
+
+        circle_marker_b67ca2eeec5d5a9570ccc44acfef4201.bindPopup(popup_9b71f6823c8deab41479f44b9d12c0db)
+        ;
+
+        
+    
+    
+            circle_marker_b67ca2eeec5d5a9570ccc44acfef4201.bindTooltip(
+                `<div>
+                     Juneau, Alaska (United States of America)<br>Mean Diurnal Temp. Range: 7.07 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a2fef3f72bfefce954d720e5d3553d21 = L.circleMarker(
+                [40.2169625031, -74.7433553484],
+                {"bubblingMouseEvents": true, "color": "cornflowerblue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "cornflowerblue", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_a5db9518917af138ee3507c00287a647);
+        
+    
+        var popup_78ae947c6857813cb84f2180e91cfb7b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_86719020d07eda951a294bb1b8803959 = $(`<div id="html_86719020d07eda951a294bb1b8803959" style="width: 100.0%; height: 100.0%;">Trenton, New Jersey (United States of America)<br>Mean Diurnal Temp. Range: 9.92 °C</div>`)[0];
+                popup_78ae947c6857813cb84f2180e91cfb7b.setContent(html_86719020d07eda951a294bb1b8803959);
+            
+        
+
+        circle_marker_a2fef3f72bfefce954d720e5d3553d21.bindPopup(popup_78ae947c6857813cb84f2180e91cfb7b)
+        ;
+
+        
+    
+    
+            circle_marker_a2fef3f72bfefce954d720e5d3553d21.bindTooltip(
+                `<div>
+                     Trenton, New Jersey (United States of America)<br>Mean Diurnal Temp. Range: 9.92 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5566bf1da107b0b1b609d8b6b8088687 = L.circleMarker(
+                [38.8995493765, -77.0094185808],
+                {"bubblingMouseEvents": true, "color": "cornflowerblue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "cornflowerblue", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_a5db9518917af138ee3507c00287a647);
+        
+    
+        var popup_9cacbf7ab6e50b40befb159f8edd8b9b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cf1aa7345233687ed2ba4498bea97860 = $(`<div id="html_cf1aa7345233687ed2ba4498bea97860" style="width: 100.0%; height: 100.0%;">Washington, District of Columbia (United States of America)<br>Mean Diurnal Temp. Range: 9.73 °C</div>`)[0];
+                popup_9cacbf7ab6e50b40befb159f8edd8b9b.setContent(html_cf1aa7345233687ed2ba4498bea97860);
+            
+        
+
+        circle_marker_5566bf1da107b0b1b609d8b6b8088687.bindPopup(popup_9cacbf7ab6e50b40befb159f8edd8b9b)
+        ;
+
+        
+    
+    
+            circle_marker_5566bf1da107b0b1b609d8b6b8088687.bindTooltip(
+                `<div>
+                     Washington, District of Columbia (United States of America)<br>Mean Diurnal Temp. Range: 9.73 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            feature_group_a5db9518917af138ee3507c00287a647.addTo(map_012bc75ad9b430a72542d620b93e691a);
+        
+    
+            var feature_group_b2f182bb7f671e56b83ffb9f69c242d0 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var circle_marker_ba2898e5d08a118749717040041b71c7 = L.circleMarker(
+                [53.5500246369, -113.499981935],
+                {"bubblingMouseEvents": true, "color": "limeGreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limeGreen", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_b2f182bb7f671e56b83ffb9f69c242d0);
+        
+    
+        var popup_a0d84a8d5c0c8b8246f453db7cc42174 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_97c46c308774d64773361f51380f3519 = $(`<div id="html_97c46c308774d64773361f51380f3519" style="width: 100.0%; height: 100.0%;">Edmonton, Alberta (Canada)<br>Mean Diurnal Temp. Range: 10.13 °C</div>`)[0];
+                popup_a0d84a8d5c0c8b8246f453db7cc42174.setContent(html_97c46c308774d64773361f51380f3519);
+            
+        
+
+        circle_marker_ba2898e5d08a118749717040041b71c7.bindPopup(popup_a0d84a8d5c0c8b8246f453db7cc42174)
+        ;
+
+        
+    
+    
+            circle_marker_ba2898e5d08a118749717040041b71c7.bindTooltip(
+                `<div>
+                     Edmonton, Alberta (Canada)<br>Mean Diurnal Temp. Range: 10.13 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_59c1bc3b9c1dda8458eaa8b13456563c = L.circleMarker(
+                [45.949997578, -66.6333077409],
+                {"bubblingMouseEvents": true, "color": "limeGreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limeGreen", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_b2f182bb7f671e56b83ffb9f69c242d0);
+        
+    
+        var popup_45cb68d2508ffded118b534de1a0f36b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_779ac04d592a97e41b01485a4503b621 = $(`<div id="html_779ac04d592a97e41b01485a4503b621" style="width: 100.0%; height: 100.0%;">Fredericton, New Brunswick (Canada)<br>Mean Diurnal Temp. Range: 10.58 °C</div>`)[0];
+                popup_45cb68d2508ffded118b534de1a0f36b.setContent(html_779ac04d592a97e41b01485a4503b621);
+            
+        
+
+        circle_marker_59c1bc3b9c1dda8458eaa8b13456563c.bindPopup(popup_45cb68d2508ffded118b534de1a0f36b)
+        ;
+
+        
+    
+    
+            circle_marker_59c1bc3b9c1dda8458eaa8b13456563c.bindTooltip(
+                `<div>
+                     Fredericton, New Brunswick (Canada)<br>Mean Diurnal Temp. Range: 10.58 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e5f77c288d673ca51cd467053a7c641a = L.circleMarker(
+                [45.4166967967, -75.7000153012],
+                {"bubblingMouseEvents": true, "color": "limeGreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limeGreen", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_b2f182bb7f671e56b83ffb9f69c242d0);
+        
+    
+        var popup_a7dea0958bb674f5ed92ac86533c5d1e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3e77efc606a26bc332cd790ef1fbdad4 = $(`<div id="html_3e77efc606a26bc332cd790ef1fbdad4" style="width: 100.0%; height: 100.0%;">Ottawa, Ontario (Canada)<br>Mean Diurnal Temp. Range: 10.03 °C</div>`)[0];
+                popup_a7dea0958bb674f5ed92ac86533c5d1e.setContent(html_3e77efc606a26bc332cd790ef1fbdad4);
+            
+        
+
+        circle_marker_e5f77c288d673ca51cd467053a7c641a.bindPopup(popup_a7dea0958bb674f5ed92ac86533c5d1e)
+        ;
+
+        
+    
+    
+            circle_marker_e5f77c288d673ca51cd467053a7c641a.bindTooltip(
+                `<div>
+                     Ottawa, Ontario (Canada)<br>Mean Diurnal Temp. Range: 10.03 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ca734a30847ef7e91c6667bc1b5dd987 = L.circleMarker(
+                [60.7167189729, -135.049984377],
+                {"bubblingMouseEvents": true, "color": "limeGreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limeGreen", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_b2f182bb7f671e56b83ffb9f69c242d0);
+        
+    
+        var popup_c595426a43a7831cd54fc01e3c60d9ec = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_53389d1ea72d0a33ba0d8ebbb90d63f4 = $(`<div id="html_53389d1ea72d0a33ba0d8ebbb90d63f4" style="width: 100.0%; height: 100.0%;">Whitehorse, Yukon (Canada)<br>Mean Diurnal Temp. Range: 10.11 °C</div>`)[0];
+                popup_c595426a43a7831cd54fc01e3c60d9ec.setContent(html_53389d1ea72d0a33ba0d8ebbb90d63f4);
+            
+        
+
+        circle_marker_ca734a30847ef7e91c6667bc1b5dd987.bindPopup(popup_c595426a43a7831cd54fc01e3c60d9ec)
+        ;
+
+        
+    
+    
+            circle_marker_ca734a30847ef7e91c6667bc1b5dd987.bindTooltip(
+                `<div>
+                     Whitehorse, Yukon (Canada)<br>Mean Diurnal Temp. Range: 10.11 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d018362b0540f098b00f6d0c855a0424 = L.circleMarker(
+                [18.5000193471, -88.2999955665],
+                {"bubblingMouseEvents": true, "color": "limeGreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limeGreen", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_b2f182bb7f671e56b83ffb9f69c242d0);
+        
+    
+        var popup_2c7538d506f4278f014dd4b0c0e59aa7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_13ce8338d26f13adbe04cee2ec58c752 = $(`<div id="html_13ce8338d26f13adbe04cee2ec58c752" style="width: 100.0%; height: 100.0%;">Chetumal, Quintana Roo (Mexico)<br>Mean Diurnal Temp. Range: 10.24 °C</div>`)[0];
+                popup_2c7538d506f4278f014dd4b0c0e59aa7.setContent(html_13ce8338d26f13adbe04cee2ec58c752);
+            
+        
+
+        circle_marker_d018362b0540f098b00f6d0c855a0424.bindPopup(popup_2c7538d506f4278f014dd4b0c0e59aa7)
+        ;
+
+        
+    
+    
+            circle_marker_d018362b0540f098b00f6d0c855a0424.bindTooltip(
+                `<div>
+                     Chetumal, Quintana Roo (Mexico)<br>Mean Diurnal Temp. Range: 10.24 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c1dab0a72911cc276190c04bb4edf543 = L.circleMarker(
+                [19.5299823191, -96.9199862079],
+                {"bubblingMouseEvents": true, "color": "limeGreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limeGreen", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_b2f182bb7f671e56b83ffb9f69c242d0);
+        
+    
+        var popup_a81fc1c3a0d3f6c207073176480c00a7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9109c904f88c17019d512a46a9a8e2df = $(`<div id="html_9109c904f88c17019d512a46a9a8e2df" style="width: 100.0%; height: 100.0%;">Xalapa, Veracruz (Mexico)<br>Mean Diurnal Temp. Range: 11.84 °C</div>`)[0];
+                popup_a81fc1c3a0d3f6c207073176480c00a7.setContent(html_9109c904f88c17019d512a46a9a8e2df);
+            
+        
+
+        circle_marker_c1dab0a72911cc276190c04bb4edf543.bindPopup(popup_a81fc1c3a0d3f6c207073176480c00a7)
+        ;
+
+        
+    
+    
+            circle_marker_c1dab0a72911cc276190c04bb4edf543.bindTooltip(
+                `<div>
+                     Xalapa, Veracruz (Mexico)<br>Mean Diurnal Temp. Range: 11.84 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c473b728ed88fd9b195297af7f415a94 = L.circleMarker(
+                [22.7704305206, -102.580002484],
+                {"bubblingMouseEvents": true, "color": "limeGreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limeGreen", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_b2f182bb7f671e56b83ffb9f69c242d0);
+        
+    
+        var popup_7e2a7f0926f29ffdf1dbfb3811fcf58f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ba1bc07bdb42019931d289a529f9d63e = $(`<div id="html_ba1bc07bdb42019931d289a529f9d63e" style="width: 100.0%; height: 100.0%;">Zacatecas, Zacatecas (Mexico)<br>Mean Diurnal Temp. Range: 10.36 °C</div>`)[0];
+                popup_7e2a7f0926f29ffdf1dbfb3811fcf58f.setContent(html_ba1bc07bdb42019931d289a529f9d63e);
+            
+        
+
+        circle_marker_c473b728ed88fd9b195297af7f415a94.bindPopup(popup_7e2a7f0926f29ffdf1dbfb3811fcf58f)
+        ;
+
+        
+    
+    
+            circle_marker_c473b728ed88fd9b195297af7f415a94.bindTooltip(
+                `<div>
+                     Zacatecas, Zacatecas (Mexico)<br>Mean Diurnal Temp. Range: 10.36 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_6ad61fc9cdaf914b468b7f4160a016d5 = L.circleMarker(
+                [42.6700169058, -73.8199491798],
+                {"bubblingMouseEvents": true, "color": "limeGreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limeGreen", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_b2f182bb7f671e56b83ffb9f69c242d0);
+        
+    
+        var popup_5680247218ded2dbcc380c81184fcee3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_854f04912f594cd0ece53549496754a2 = $(`<div id="html_854f04912f594cd0ece53549496754a2" style="width: 100.0%; height: 100.0%;">Albany, New York (United States of America)<br>Mean Diurnal Temp. Range: 11.15 °C</div>`)[0];
+                popup_5680247218ded2dbcc380c81184fcee3.setContent(html_854f04912f594cd0ece53549496754a2);
+            
+        
+
+        circle_marker_6ad61fc9cdaf914b468b7f4160a016d5.bindPopup(popup_5680247218ded2dbcc380c81184fcee3)
+        ;
+
+        
+    
+    
+            circle_marker_6ad61fc9cdaf914b468b7f4160a016d5.bindTooltip(
+                `<div>
+                     Albany, New York (United States of America)<br>Mean Diurnal Temp. Range: 11.15 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f744c7fcc4f9d72ef3771bccd538ded9 = L.circleMarker(
+                [38.9783300975, -76.4924992286],
+                {"bubblingMouseEvents": true, "color": "limeGreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limeGreen", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_b2f182bb7f671e56b83ffb9f69c242d0);
+        
+    
+        var popup_144d3d77f406242b91dbeaf430740ef7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c7c5501bca915304c6f1e6c79929bb61 = $(`<div id="html_c7c5501bca915304c6f1e6c79929bb61" style="width: 100.0%; height: 100.0%;">Annapolis, Maryland (United States of America)<br>Mean Diurnal Temp. Range: 10.84 °C</div>`)[0];
+                popup_144d3d77f406242b91dbeaf430740ef7.setContent(html_c7c5501bca915304c6f1e6c79929bb61);
+            
+        
+
+        circle_marker_f744c7fcc4f9d72ef3771bccd538ded9.bindPopup(popup_144d3d77f406242b91dbeaf430740ef7)
+        ;
+
+        
+    
+    
+            circle_marker_f744c7fcc4f9d72ef3771bccd538ded9.bindTooltip(
+                `<div>
+                     Annapolis, Maryland (United States of America)<br>Mean Diurnal Temp. Range: 10.84 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_bce43960ac82301a0da1a365e8415923 = L.circleMarker(
+                [33.830013854, -84.3999493833],
+                {"bubblingMouseEvents": true, "color": "limeGreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limeGreen", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_b2f182bb7f671e56b83ffb9f69c242d0);
+        
+    
+        var popup_67c3d81359e40d79c5f9dbdbfdd1cfa0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7e92cf580647997c4f70895d964be091 = $(`<div id="html_7e92cf580647997c4f70895d964be091" style="width: 100.0%; height: 100.0%;">Atlanta, Georgia (United States of America)<br>Mean Diurnal Temp. Range: 10.77 °C</div>`)[0];
+                popup_67c3d81359e40d79c5f9dbdbfdd1cfa0.setContent(html_7e92cf580647997c4f70895d964be091);
+            
+        
+
+        circle_marker_bce43960ac82301a0da1a365e8415923.bindPopup(popup_67c3d81359e40d79c5f9dbdbfdd1cfa0)
+        ;
+
+        
+    
+    
+            circle_marker_bce43960ac82301a0da1a365e8415923.bindTooltip(
+                `<div>
+                     Atlanta, Georgia (United States of America)<br>Mean Diurnal Temp. Range: 10.77 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_6f7b02fc5586a23227893c19b51a93d5 = L.circleMarker(
+                [30.2669496857, -97.7427783628],
+                {"bubblingMouseEvents": true, "color": "limeGreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limeGreen", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_b2f182bb7f671e56b83ffb9f69c242d0);
+        
+    
+        var popup_2674cfca526cdd6e4e1714e64bb6155a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_406abb12ad67b0ec456df614c242469a = $(`<div id="html_406abb12ad67b0ec456df614c242469a" style="width: 100.0%; height: 100.0%;">Austin, Texas (United States of America)<br>Mean Diurnal Temp. Range: 11.76 °C</div>`)[0];
+                popup_2674cfca526cdd6e4e1714e64bb6155a.setContent(html_406abb12ad67b0ec456df614c242469a);
+            
+        
+
+        circle_marker_6f7b02fc5586a23227893c19b51a93d5.bindPopup(popup_2674cfca526cdd6e4e1714e64bb6155a)
+        ;
+
+        
+    
+    
+            circle_marker_6f7b02fc5586a23227893c19b51a93d5.bindTooltip(
+                `<div>
+                     Austin, Texas (United States of America)<br>Mean Diurnal Temp. Range: 11.76 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b430ab3aeeadd0cb1e28db5f47605e41 = L.circleMarker(
+                [38.3497379751, -81.6327281105],
+                {"bubblingMouseEvents": true, "color": "limeGreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limeGreen", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_b2f182bb7f671e56b83ffb9f69c242d0);
+        
+    
+        var popup_49fd61c02b98b4f7984bdcbe268954e7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ea7f739a0819681c7995b157482d87e9 = $(`<div id="html_ea7f739a0819681c7995b157482d87e9" style="width: 100.0%; height: 100.0%;">Charleston, West Virginia (United States of America)<br>Mean Diurnal Temp. Range: 11.83 °C</div>`)[0];
+                popup_49fd61c02b98b4f7984bdcbe268954e7.setContent(html_ea7f739a0819681c7995b157482d87e9);
+            
+        
+
+        circle_marker_b430ab3aeeadd0cb1e28db5f47605e41.bindPopup(popup_49fd61c02b98b4f7984bdcbe268954e7)
+        ;
+
+        
+    
+    
+            circle_marker_b430ab3aeeadd0cb1e28db5f47605e41.bindTooltip(
+                `<div>
+                     Charleston, West Virginia (United States of America)<br>Mean Diurnal Temp. Range: 11.83 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_831467143769c4aa69ee19cdcf405369 = L.circleMarker(
+                [39.9799743846, -82.9900096046],
+                {"bubblingMouseEvents": true, "color": "limeGreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limeGreen", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_b2f182bb7f671e56b83ffb9f69c242d0);
+        
+    
+        var popup_c7aa87197f6693de317c5d4684347ea8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bc9bab251f91b2fd145b170b6e0b571d = $(`<div id="html_bc9bab251f91b2fd145b170b6e0b571d" style="width: 100.0%; height: 100.0%;">Columbus, Ohio (United States of America)<br>Mean Diurnal Temp. Range: 10.77 °C</div>`)[0];
+                popup_c7aa87197f6693de317c5d4684347ea8.setContent(html_bc9bab251f91b2fd145b170b6e0b571d);
+            
+        
+
+        circle_marker_831467143769c4aa69ee19cdcf405369.bindPopup(popup_c7aa87197f6693de317c5d4684347ea8)
+        ;
+
+        
+    
+    
+            circle_marker_831467143769c4aa69ee19cdcf405369.bindTooltip(
+                `<div>
+                     Columbus, Ohio (United States of America)<br>Mean Diurnal Temp. Range: 10.77 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_698d2bb46e44a9fbb1d549e70515358e = L.circleMarker(
+                [41.5799800812, -93.6199809181],
+                {"bubblingMouseEvents": true, "color": "limeGreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limeGreen", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_b2f182bb7f671e56b83ffb9f69c242d0);
+        
+    
+        var popup_bb04506a81b47d6945b887f34772b6c3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3e354c375bbf986f5f89a340f2b703ed = $(`<div id="html_3e354c375bbf986f5f89a340f2b703ed" style="width: 100.0%; height: 100.0%;">Des Moines, Iowa (United States of America)<br>Mean Diurnal Temp. Range: 10.80 °C</div>`)[0];
+                popup_bb04506a81b47d6945b887f34772b6c3.setContent(html_3e354c375bbf986f5f89a340f2b703ed);
+            
+        
+
+        circle_marker_698d2bb46e44a9fbb1d549e70515358e.bindPopup(popup_bb04506a81b47d6945b887f34772b6c3)
+        ;
+
+        
+    
+    
+            circle_marker_698d2bb46e44a9fbb1d549e70515358e.bindTooltip(
+                `<div>
+                     Des Moines, Iowa (United States of America)<br>Mean Diurnal Temp. Range: 10.80 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_9adef3c284e2df05cc582ecc92eec40b = L.circleMarker(
+                [39.1580865672, -75.5247030046],
+                {"bubblingMouseEvents": true, "color": "limeGreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limeGreen", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_b2f182bb7f671e56b83ffb9f69c242d0);
+        
+    
+        var popup_f0fcea7062563ef8044eb8491d2507da = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5ef582bf417fce229e1d51fccbf8ac1d = $(`<div id="html_5ef582bf417fce229e1d51fccbf8ac1d" style="width: 100.0%; height: 100.0%;">Dover, Delaware (United States of America)<br>Mean Diurnal Temp. Range: 10.40 °C</div>`)[0];
+                popup_f0fcea7062563ef8044eb8491d2507da.setContent(html_5ef582bf417fce229e1d51fccbf8ac1d);
+            
+        
+
+        circle_marker_9adef3c284e2df05cc582ecc92eec40b.bindPopup(popup_f0fcea7062563ef8044eb8491d2507da)
+        ;
+
+        
+    
+    
+            circle_marker_9adef3c284e2df05cc582ecc92eec40b.bindTooltip(
+                `<div>
+                     Dover, Delaware (United States of America)<br>Mean Diurnal Temp. Range: 10.40 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e66796948af611cb2989f84ab4aa5fc8 = L.circleMarker(
+                [38.2008064972, -84.8733571795],
+                {"bubblingMouseEvents": true, "color": "limeGreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limeGreen", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_b2f182bb7f671e56b83ffb9f69c242d0);
+        
+    
+        var popup_7a35aa3a627230e54f79fdf9988b182f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_082c6d983cb5534c2517f939f062608f = $(`<div id="html_082c6d983cb5534c2517f939f062608f" style="width: 100.0%; height: 100.0%;">Frankfort, Kentucky (United States of America)<br>Mean Diurnal Temp. Range: 10.58 °C</div>`)[0];
+                popup_7a35aa3a627230e54f79fdf9988b182f.setContent(html_082c6d983cb5534c2517f939f062608f);
+            
+        
+
+        circle_marker_e66796948af611cb2989f84ab4aa5fc8.bindPopup(popup_7a35aa3a627230e54f79fdf9988b182f)
+        ;
+
+        
+    
+    
+            circle_marker_e66796948af611cb2989f84ab4aa5fc8.bindTooltip(
+                `<div>
+                     Frankfort, Kentucky (United States of America)<br>Mean Diurnal Temp. Range: 10.58 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_619eb0f63cc0a8871746b1bd59e715f2 = L.circleMarker(
+                [40.2735998729, -76.8847491879],
+                {"bubblingMouseEvents": true, "color": "limeGreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limeGreen", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_b2f182bb7f671e56b83ffb9f69c242d0);
+        
+    
+        var popup_b4e633624290232d82c2a7fdf60fdb35 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d6e5c4a53914a32cc9cf79b1d256663e = $(`<div id="html_d6e5c4a53914a32cc9cf79b1d256663e" style="width: 100.0%; height: 100.0%;">Harrisburg, Pennsylvania (United States of America)<br>Mean Diurnal Temp. Range: 10.38 °C</div>`)[0];
+                popup_b4e633624290232d82c2a7fdf60fdb35.setContent(html_d6e5c4a53914a32cc9cf79b1d256663e);
+            
+        
+
+        circle_marker_619eb0f63cc0a8871746b1bd59e715f2.bindPopup(popup_b4e633624290232d82c2a7fdf60fdb35)
+        ;
+
+        
+    
+    
+            circle_marker_619eb0f63cc0a8871746b1bd59e715f2.bindTooltip(
+                `<div>
+                     Harrisburg, Pennsylvania (United States of America)<br>Mean Diurnal Temp. Range: 10.38 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_50790b6370d2d55f51b3798750381975 = L.circleMarker(
+                [41.770020161, -72.6799670834],
+                {"bubblingMouseEvents": true, "color": "limeGreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limeGreen", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_b2f182bb7f671e56b83ffb9f69c242d0);
+        
+    
+        var popup_7f8aec5f6edb4e4371dcb301a38f65b4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e273593fafb798b5fa2da0cfa4323a1c = $(`<div id="html_e273593fafb798b5fa2da0cfa4323a1c" style="width: 100.0%; height: 100.0%;">Hartford, Connecticut (United States of America)<br>Mean Diurnal Temp. Range: 11.36 °C</div>`)[0];
+                popup_7f8aec5f6edb4e4371dcb301a38f65b4.setContent(html_e273593fafb798b5fa2da0cfa4323a1c);
+            
+        
+
+        circle_marker_50790b6370d2d55f51b3798750381975.bindPopup(popup_7f8aec5f6edb4e4371dcb301a38f65b4)
+        ;
+
+        
+    
+    
+            circle_marker_50790b6370d2d55f51b3798750381975.bindTooltip(
+                `<div>
+                     Hartford, Connecticut (United States of America)<br>Mean Diurnal Temp. Range: 11.36 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5a63f1d4084988b590617785c21a42ae = L.circleMarker(
+                [39.7499884227, -86.1700480568],
+                {"bubblingMouseEvents": true, "color": "limeGreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limeGreen", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_b2f182bb7f671e56b83ffb9f69c242d0);
+        
+    
+        var popup_371688baa6d10e13b6662e7d8dc3c0e9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c7b4abcfe0a5701b935b97d6a3170dda = $(`<div id="html_c7b4abcfe0a5701b935b97d6a3170dda" style="width: 100.0%; height: 100.0%;">Indianapolis, Indiana (United States of America)<br>Mean Diurnal Temp. Range: 10.66 °C</div>`)[0];
+                popup_371688baa6d10e13b6662e7d8dc3c0e9.setContent(html_c7b4abcfe0a5701b935b97d6a3170dda);
+            
+        
+
+        circle_marker_5a63f1d4084988b590617785c21a42ae.bindPopup(popup_371688baa6d10e13b6662e7d8dc3c0e9)
+        ;
+
+        
+    
+    
+            circle_marker_5a63f1d4084988b590617785c21a42ae.bindTooltip(
+                `<div>
+                     Indianapolis, Indiana (United States of America)<br>Mean Diurnal Temp. Range: 10.66 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_3c293ea879a7a7444b2b536636c2606e = L.circleMarker(
+                [32.298815327, -90.1849967873],
+                {"bubblingMouseEvents": true, "color": "limeGreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limeGreen", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_b2f182bb7f671e56b83ffb9f69c242d0);
+        
+    
+        var popup_cbec11ce720d6cfd74e86c8ad4e49a43 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3d3bfa96f1b6d725552a07dac8ca26fa = $(`<div id="html_3d3bfa96f1b6d725552a07dac8ca26fa" style="width: 100.0%; height: 100.0%;">Jackson, Mississippi (United States of America)<br>Mean Diurnal Temp. Range: 10.43 °C</div>`)[0];
+                popup_cbec11ce720d6cfd74e86c8ad4e49a43.setContent(html_3d3bfa96f1b6d725552a07dac8ca26fa);
+            
+        
+
+        circle_marker_3c293ea879a7a7444b2b536636c2606e.bindPopup(popup_cbec11ce720d6cfd74e86c8ad4e49a43)
+        ;
+
+        
+    
+    
+            circle_marker_3c293ea879a7a7444b2b536636c2606e.bindTooltip(
+                `<div>
+                     Jackson, Mississippi (United States of America)<br>Mean Diurnal Temp. Range: 10.43 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_4a510075d124ae548729c3c2223e1223 = L.circleMarker(
+                [38.5766233511, -92.1733250343],
+                {"bubblingMouseEvents": true, "color": "limeGreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limeGreen", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_b2f182bb7f671e56b83ffb9f69c242d0);
+        
+    
+        var popup_ffa8589ca8bc51a6bd01f6967b0de20e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7df34435024b9b9e406d348f87165220 = $(`<div id="html_7df34435024b9b9e406d348f87165220" style="width: 100.0%; height: 100.0%;">Jefferson City, Missouri (United States of America)<br>Mean Diurnal Temp. Range: 11.25 °C</div>`)[0];
+                popup_ffa8589ca8bc51a6bd01f6967b0de20e.setContent(html_7df34435024b9b9e406d348f87165220);
+            
+        
+
+        circle_marker_4a510075d124ae548729c3c2223e1223.bindPopup(popup_ffa8589ca8bc51a6bd01f6967b0de20e)
+        ;
+
+        
+    
+    
+            circle_marker_4a510075d124ae548729c3c2223e1223.bindTooltip(
+                `<div>
+                     Jefferson City, Missouri (United States of America)<br>Mean Diurnal Temp. Range: 11.25 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b9275a7a02b6e1c4ecac4c0cd6ca02cd = L.circleMarker(
+                [42.7335272411, -84.5467362892],
+                {"bubblingMouseEvents": true, "color": "limeGreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limeGreen", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_b2f182bb7f671e56b83ffb9f69c242d0);
+        
+    
+        var popup_a13841a31a627784bd8953e9bac7e816 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d3cb69eabe79745642e6e541a9fd7d27 = $(`<div id="html_d3cb69eabe79745642e6e541a9fd7d27" style="width: 100.0%; height: 100.0%;">Lansing, Michigan (United States of America)<br>Mean Diurnal Temp. Range: 10.90 °C</div>`)[0];
+                popup_a13841a31a627784bd8953e9bac7e816.setContent(html_d3cb69eabe79745642e6e541a9fd7d27);
+            
+        
+
+        circle_marker_b9275a7a02b6e1c4ecac4c0cd6ca02cd.bindPopup(popup_a13841a31a627784bd8953e9bac7e816)
+        ;
+
+        
+    
+    
+            circle_marker_b9275a7a02b6e1c4ecac4c0cd6ca02cd.bindTooltip(
+                `<div>
+                     Lansing, Michigan (United States of America)<br>Mean Diurnal Temp. Range: 10.90 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_47183942482014adf6c90c915978e645 = L.circleMarker(
+                [34.7360825796, -92.3310931821],
+                {"bubblingMouseEvents": true, "color": "limeGreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limeGreen", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_b2f182bb7f671e56b83ffb9f69c242d0);
+        
+    
+        var popup_43f71058bbec58f6a210e5466e99c2bf = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d379ee8fa6048ec44cecbef8522bbdeb = $(`<div id="html_d379ee8fa6048ec44cecbef8522bbdeb" style="width: 100.0%; height: 100.0%;">Little Rock, Arkansas (United States of America)<br>Mean Diurnal Temp. Range: 10.36 °C</div>`)[0];
+                popup_43f71058bbec58f6a210e5466e99c2bf.setContent(html_d379ee8fa6048ec44cecbef8522bbdeb);
+            
+        
+
+        circle_marker_47183942482014adf6c90c915978e645.bindPopup(popup_43f71058bbec58f6a210e5466e99c2bf)
+        ;
+
+        
+    
+    
+            circle_marker_47183942482014adf6c90c915978e645.bindTooltip(
+                `<div>
+                     Little Rock, Arkansas (United States of America)<br>Mean Diurnal Temp. Range: 10.36 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e38ef174858b3004583292411b6cce88 = L.circleMarker(
+                [43.073015563, -89.4011169858],
+                {"bubblingMouseEvents": true, "color": "limeGreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limeGreen", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_b2f182bb7f671e56b83ffb9f69c242d0);
+        
+    
+        var popup_ed87f623fbd03fdd2c6b95669de43a82 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9c38d9fac32956fcbe7ade0137d59178 = $(`<div id="html_9c38d9fac32956fcbe7ade0137d59178" style="width: 100.0%; height: 100.0%;">Madison, Wisconsin (United States of America)<br>Mean Diurnal Temp. Range: 11.24 °C</div>`)[0];
+                popup_ed87f623fbd03fdd2c6b95669de43a82.setContent(html_9c38d9fac32956fcbe7ade0137d59178);
+            
+        
+
+        circle_marker_e38ef174858b3004583292411b6cce88.bindPopup(popup_ed87f623fbd03fdd2c6b95669de43a82)
+        ;
+
+        
+    
+    
+            circle_marker_e38ef174858b3004583292411b6cce88.bindTooltip(
+                `<div>
+                     Madison, Wisconsin (United States of America)<br>Mean Diurnal Temp. Range: 11.24 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c8d269b12d58e04b8e35b2e0286b915f = L.circleMarker(
+                [36.1699743846, -86.7799849871],
+                {"bubblingMouseEvents": true, "color": "limeGreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limeGreen", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_b2f182bb7f671e56b83ffb9f69c242d0);
+        
+    
+        var popup_5c9f82d55c20215c1340eab18c0be091 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_799451a35c6488330dbcd8317b1659b1 = $(`<div id="html_799451a35c6488330dbcd8317b1659b1" style="width: 100.0%; height: 100.0%;">Nashville, Tennessee (United States of America)<br>Mean Diurnal Temp. Range: 11.70 °C</div>`)[0];
+                popup_5c9f82d55c20215c1340eab18c0be091.setContent(html_799451a35c6488330dbcd8317b1659b1);
+            
+        
+
+        circle_marker_c8d269b12d58e04b8e35b2e0286b915f.bindPopup(popup_5c9f82d55c20215c1340eab18c0be091)
+        ;
+
+        
+    
+    
+            circle_marker_c8d269b12d58e04b8e35b2e0286b915f.bindTooltip(
+                `<div>
+                     Nashville, Tennessee (United States of America)<br>Mean Diurnal Temp. Range: 11.70 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_027b626be1c6dfd66b45874c880807b4 = L.circleMarker(
+                [47.0380448599, -122.899434043],
+                {"bubblingMouseEvents": true, "color": "limeGreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limeGreen", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_b2f182bb7f671e56b83ffb9f69c242d0);
+        
+    
+        var popup_e61ba5d0e17227da039f97cf2a7e0ccc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_57d4b729731db1ad1a43f7b6f09f96ac = $(`<div id="html_57d4b729731db1ad1a43f7b6f09f96ac" style="width: 100.0%; height: 100.0%;">Olympia, Washington (United States of America)<br>Mean Diurnal Temp. Range: 11.53 °C</div>`)[0];
+                popup_e61ba5d0e17227da039f97cf2a7e0ccc.setContent(html_57d4b729731db1ad1a43f7b6f09f96ac);
+            
+        
+
+        circle_marker_027b626be1c6dfd66b45874c880807b4.bindPopup(popup_e61ba5d0e17227da039f97cf2a7e0ccc)
+        ;
+
+        
+    
+    
+            circle_marker_027b626be1c6dfd66b45874c880807b4.bindTooltip(
+                `<div>
+                     Olympia, Washington (United States of America)<br>Mean Diurnal Temp. Range: 11.53 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_75ca24e6918f27cd6ad0e32e2dba4806 = L.circleMarker(
+                [41.8211023143, -71.4149796973],
+                {"bubblingMouseEvents": true, "color": "limeGreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limeGreen", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_b2f182bb7f671e56b83ffb9f69c242d0);
+        
+    
+        var popup_b17dfed726d5919bbbdf4714bbc6cfc4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e2d2d7fce9102a1490b5088ff59305df = $(`<div id="html_e2d2d7fce9102a1490b5088ff59305df" style="width: 100.0%; height: 100.0%;">Providence, Rhode Island (United States of America)<br>Mean Diurnal Temp. Range: 10.04 °C</div>`)[0];
+                popup_b17dfed726d5919bbbdf4714bbc6cfc4.setContent(html_e2d2d7fce9102a1490b5088ff59305df);
+            
+        
+
+        circle_marker_75ca24e6918f27cd6ad0e32e2dba4806.bindPopup(popup_b17dfed726d5919bbbdf4714bbc6cfc4)
+        ;
+
+        
+    
+    
+            circle_marker_75ca24e6918f27cd6ad0e32e2dba4806.bindTooltip(
+                `<div>
+                     Providence, Rhode Island (United States of America)<br>Mean Diurnal Temp. Range: 10.04 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e9ff8239d8592db111fce83d51dbcd9d = L.circleMarker(
+                [37.5500193472, -77.4499860043],
+                {"bubblingMouseEvents": true, "color": "limeGreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limeGreen", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_b2f182bb7f671e56b83ffb9f69c242d0);
+        
+    
+        var popup_65f7005d38a739e9e0da5fb558aa94e3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7637814d2997febf81fe58da65cc272f = $(`<div id="html_7637814d2997febf81fe58da65cc272f" style="width: 100.0%; height: 100.0%;">Richmond, Virginia (United States of America)<br>Mean Diurnal Temp. Range: 11.96 °C</div>`)[0];
+                popup_65f7005d38a739e9e0da5fb558aa94e3.setContent(html_7637814d2997febf81fe58da65cc272f);
+            
+        
+
+        circle_marker_e9ff8239d8592db111fce83d51dbcd9d.bindPopup(popup_65f7005d38a739e9e0da5fb558aa94e3)
+        ;
+
+        
+    
+    
+            circle_marker_e9ff8239d8592db111fce83d51dbcd9d.bindTooltip(
+                `<div>
+                     Richmond, Virginia (United States of America)<br>Mean Diurnal Temp. Range: 11.96 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_811c08eadb548be7a7a3e2fb0478590f = L.circleMarker(
+                [44.9439866324, -93.0849748146],
+                {"bubblingMouseEvents": true, "color": "limeGreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limeGreen", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_b2f182bb7f671e56b83ffb9f69c242d0);
+        
+    
+        var popup_1fb33b455b62eebaa2d5fffaec254df7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1c5a96b688f1b9b06389088b7546786b = $(`<div id="html_1c5a96b688f1b9b06389088b7546786b" style="width: 100.0%; height: 100.0%;">Saint Paul, Minnesota (United States of America)<br>Mean Diurnal Temp. Range: 10.20 °C</div>`)[0];
+                popup_1fb33b455b62eebaa2d5fffaec254df7.setContent(html_1c5a96b688f1b9b06389088b7546786b);
+            
+        
+
+        circle_marker_811c08eadb548be7a7a3e2fb0478590f.bindPopup(popup_1fb33b455b62eebaa2d5fffaec254df7)
+        ;
+
+        
+    
+    
+            circle_marker_811c08eadb548be7a7a3e2fb0478590f.bindTooltip(
+                `<div>
+                     Saint Paul, Minnesota (United States of America)<br>Mean Diurnal Temp. Range: 10.20 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_961a1316176565ad335bd50b080d676f = L.circleMarker(
+                [44.9280702912, -123.02389673],
+                {"bubblingMouseEvents": true, "color": "limeGreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limeGreen", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_b2f182bb7f671e56b83ffb9f69c242d0);
+        
+    
+        var popup_18ad2bc1fda85e82bec9422e9a489386 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1fc422e0044743ce181cead85b1a6d4d = $(`<div id="html_1fc422e0044743ce181cead85b1a6d4d" style="width: 100.0%; height: 100.0%;">Salem, Oregon (United States of America)<br>Mean Diurnal Temp. Range: 11.67 °C</div>`)[0];
+                popup_18ad2bc1fda85e82bec9422e9a489386.setContent(html_1fc422e0044743ce181cead85b1a6d4d);
+            
+        
+
+        circle_marker_961a1316176565ad335bd50b080d676f.bindPopup(popup_18ad2bc1fda85e82bec9422e9a489386)
+        ;
+
+        
+    
+    
+            circle_marker_961a1316176565ad335bd50b080d676f.bindTooltip(
+                `<div>
+                     Salem, Oregon (United States of America)<br>Mean Diurnal Temp. Range: 11.67 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_6b256412f5f555b7a99a524967cfa007 = L.circleMarker(
+                [39.8200099885, -89.650016522],
+                {"bubblingMouseEvents": true, "color": "limeGreen", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "limeGreen", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_b2f182bb7f671e56b83ffb9f69c242d0);
+        
+    
+        var popup_a7bf15d252ba9a3a1353c5b131231ed2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_89c7cb576b474b7ea14426919a77985d = $(`<div id="html_89c7cb576b474b7ea14426919a77985d" style="width: 100.0%; height: 100.0%;">Springfield, Illinois (United States of America)<br>Mean Diurnal Temp. Range: 10.77 °C</div>`)[0];
+                popup_a7bf15d252ba9a3a1353c5b131231ed2.setContent(html_89c7cb576b474b7ea14426919a77985d);
+            
+        
+
+        circle_marker_6b256412f5f555b7a99a524967cfa007.bindPopup(popup_a7bf15d252ba9a3a1353c5b131231ed2)
+        ;
+
+        
+    
+    
+            circle_marker_6b256412f5f555b7a99a524967cfa007.bindTooltip(
+                `<div>
+                     Springfield, Illinois (United States of America)<br>Mean Diurnal Temp. Range: 10.77 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            feature_group_b2f182bb7f671e56b83ffb9f69c242d0.addTo(map_012bc75ad9b430a72542d620b93e691a);
+        
+    
+            var feature_group_562442d09d0fdba23fb3c9f1390d1eff = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var circle_marker_23609a693015673aa29fda2f21873a4e = L.circleMarker(
+                [50.4500329784, -104.61700993],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_562442d09d0fdba23fb3c9f1390d1eff);
+        
+    
+        var popup_a0a0050d21d3ea97e9828ea9c4eca86c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5c44a2e053a53d667bf253c5bf34c755 = $(`<div id="html_5c44a2e053a53d667bf253c5bf34c755" style="width: 100.0%; height: 100.0%;">Regina, Saskatchewan (Canada)<br>Mean Diurnal Temp. Range: 12.84 °C</div>`)[0];
+                popup_a0a0050d21d3ea97e9828ea9c4eca86c.setContent(html_5c44a2e053a53d667bf253c5bf34c755);
+            
+        
+
+        circle_marker_23609a693015673aa29fda2f21873a4e.bindPopup(popup_a0a0050d21d3ea97e9828ea9c4eca86c)
+        ;
+
+        
+    
+    
+            circle_marker_23609a693015673aa29fda2f21873a4e.bindTooltip(
+                `<div>
+                     Regina, Saskatchewan (Canada)<br>Mean Diurnal Temp. Range: 12.84 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0ed18c0e8b79ee145b2cefa87a52c29a = L.circleMarker(
+                [19.8299898468, -90.4999904803],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_562442d09d0fdba23fb3c9f1390d1eff);
+        
+    
+        var popup_c2e5e6a03e10eb8c41537f2484ca5448 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_132b5fdaf4644c0c84e3b517bf747b6e = $(`<div id="html_132b5fdaf4644c0c84e3b517bf747b6e" style="width: 100.0%; height: 100.0%;">Campeche, Campeche (Mexico)<br>Mean Diurnal Temp. Range: 12.93 °C</div>`)[0];
+                popup_c2e5e6a03e10eb8c41537f2484ca5448.setContent(html_132b5fdaf4644c0c84e3b517bf747b6e);
+            
+        
+
+        circle_marker_0ed18c0e8b79ee145b2cefa87a52c29a.bindPopup(popup_c2e5e6a03e10eb8c41537f2484ca5448)
+        ;
+
+        
+    
+    
+            circle_marker_0ed18c0e8b79ee145b2cefa87a52c29a.bindTooltip(
+                `<div>
+                     Campeche, Campeche (Mexico)<br>Mean Diurnal Temp. Range: 12.93 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_6ef4809870366b111f3c597a57bc0f5d = L.circleMarker(
+                [20.1704341827, -98.7300307635],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_562442d09d0fdba23fb3c9f1390d1eff);
+        
+    
+        var popup_465b3f235ad6dc8eb786b569117e98eb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_59ce70816604a40791a263d556892aa3 = $(`<div id="html_59ce70816604a40791a263d556892aa3" style="width: 100.0%; height: 100.0%;">Pachuca, Hidalgo (Mexico)<br>Mean Diurnal Temp. Range: 13.75 °C</div>`)[0];
+                popup_465b3f235ad6dc8eb786b569117e98eb.setContent(html_59ce70816604a40791a263d556892aa3);
+            
+        
+
+        circle_marker_6ef4809870366b111f3c597a57bc0f5d.bindPopup(popup_465b3f235ad6dc8eb786b569117e98eb)
+        ;
+
+        
+    
+    
+            circle_marker_6ef4809870366b111f3c597a57bc0f5d.bindTooltip(
+                `<div>
+                     Pachuca, Hidalgo (Mexico)<br>Mean Diurnal Temp. Range: 13.75 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_863f84708a02638cb56bb87b75af1006 = L.circleMarker(
+                [46.8083172802, -100.783316286],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_562442d09d0fdba23fb3c9f1390d1eff);
+        
+    
+        var popup_25f450e946800a7e2efd843ef5ab8e3c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d80c233821eb31eba932ef853ea1ab67 = $(`<div id="html_d80c233821eb31eba932ef853ea1ab67" style="width: 100.0%; height: 100.0%;">Bismarck, North Dakota (United States of America)<br>Mean Diurnal Temp. Range: 13.46 °C</div>`)[0];
+                popup_25f450e946800a7e2efd843ef5ab8e3c.setContent(html_d80c233821eb31eba932ef853ea1ab67);
+            
+        
+
+        circle_marker_863f84708a02638cb56bb87b75af1006.bindPopup(popup_25f450e946800a7e2efd843ef5ab8e3c)
+        ;
+
+        
+    
+    
+            circle_marker_863f84708a02638cb56bb87b75af1006.bindTooltip(
+                `<div>
+                     Bismarck, North Dakota (United States of America)<br>Mean Diurnal Temp. Range: 13.46 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_db334318823e78d9f416a11143a29163 = L.circleMarker(
+                [43.6085901073, -116.22748987],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_562442d09d0fdba23fb3c9f1390d1eff);
+        
+    
+        var popup_4d0739ece624fa5a1aa07839639ac66c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cc83fe3c1ada45aba15257fd5b5a0e3d = $(`<div id="html_cc83fe3c1ada45aba15257fd5b5a0e3d" style="width: 100.0%; height: 100.0%;">Boise, Idaho (United States of America)<br>Mean Diurnal Temp. Range: 13.03 °C</div>`)[0];
+                popup_4d0739ece624fa5a1aa07839639ac66c.setContent(html_cc83fe3c1ada45aba15257fd5b5a0e3d);
+            
+        
+
+        circle_marker_db334318823e78d9f416a11143a29163.bindPopup(popup_4d0739ece624fa5a1aa07839639ac66c)
+        ;
+
+        
+    
+    
+            circle_marker_db334318823e78d9f416a11143a29163.bindTooltip(
+                `<div>
+                     Boise, Idaho (United States of America)<br>Mean Diurnal Temp. Range: 13.03 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_751597dce24104861e0c05c5e9c02719 = L.circleMarker(
+                [41.1400069367, -104.819710736],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_562442d09d0fdba23fb3c9f1390d1eff);
+        
+    
+        var popup_afadc7ce4575f491d69e93d12535776e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_78aded0cb9ef4abcc8f9789b16ed3ad0 = $(`<div id="html_78aded0cb9ef4abcc8f9789b16ed3ad0" style="width: 100.0%; height: 100.0%;">Cheyenne, Wyoming (United States of America)<br>Mean Diurnal Temp. Range: 13.78 °C</div>`)[0];
+                popup_afadc7ce4575f491d69e93d12535776e.setContent(html_78aded0cb9ef4abcc8f9789b16ed3ad0);
+            
+        
+
+        circle_marker_751597dce24104861e0c05c5e9c02719.bindPopup(popup_afadc7ce4575f491d69e93d12535776e)
+        ;
+
+        
+    
+    
+            circle_marker_751597dce24104861e0c05c5e9c02719.bindTooltip(
+                `<div>
+                     Cheyenne, Wyoming (United States of America)<br>Mean Diurnal Temp. Range: 13.78 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_cdd25b46627cb7e318ca07c4f3f35e8f = L.circleMarker(
+                [34.0399751984, -80.8999821388],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_562442d09d0fdba23fb3c9f1390d1eff);
+        
+    
+        var popup_0b4b7274c4289705d5aa20a9a5840e96 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7715c8c2d0fee03aafcce938273fabee = $(`<div id="html_7715c8c2d0fee03aafcce938273fabee" style="width: 100.0%; height: 100.0%;">Columbia, South Carolina (United States of America)<br>Mean Diurnal Temp. Range: 12.99 °C</div>`)[0];
+                popup_0b4b7274c4289705d5aa20a9a5840e96.setContent(html_7715c8c2d0fee03aafcce938273fabee);
+            
+        
+
+        circle_marker_cdd25b46627cb7e318ca07c4f3f35e8f.bindPopup(popup_0b4b7274c4289705d5aa20a9a5840e96)
+        ;
+
+        
+    
+    
+            circle_marker_cdd25b46627cb7e318ca07c4f3f35e8f.bindTooltip(
+                `<div>
+                     Columbia, South Carolina (United States of America)<br>Mean Diurnal Temp. Range: 12.99 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d1695450581b8c3b4917e122354aa5b5 = L.circleMarker(
+                [43.2080719188, -71.5380471208],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_562442d09d0fdba23fb3c9f1390d1eff);
+        
+    
+        var popup_04be466c7fa7d7b5e975ac67647150d0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_27b412df1e52ed4cae0d9dc8409bef63 = $(`<div id="html_27b412df1e52ed4cae0d9dc8409bef63" style="width: 100.0%; height: 100.0%;">Concord, New Hampshire (United States of America)<br>Mean Diurnal Temp. Range: 13.04 °C</div>`)[0];
+                popup_04be466c7fa7d7b5e975ac67647150d0.setContent(html_27b412df1e52ed4cae0d9dc8409bef63);
+            
+        
+
+        circle_marker_d1695450581b8c3b4917e122354aa5b5.bindPopup(popup_04be466c7fa7d7b5e975ac67647150d0)
+        ;
+
+        
+    
+    
+            circle_marker_d1695450581b8c3b4917e122354aa5b5.bindTooltip(
+                `<div>
+                     Concord, New Hampshire (United States of America)<br>Mean Diurnal Temp. Range: 13.04 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_dcb4a28c4fc3b02fb82199e1273eb6d8 = L.circleMarker(
+                [46.5927490428, -112.035290977],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_562442d09d0fdba23fb3c9f1390d1eff);
+        
+    
+        var popup_33da40cb2891981a5aa426790c237250 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0db970bec46eff760a990e7168276769 = $(`<div id="html_0db970bec46eff760a990e7168276769" style="width: 100.0%; height: 100.0%;">Helena, Montana (United States of America)<br>Mean Diurnal Temp. Range: 13.85 °C</div>`)[0];
+                popup_33da40cb2891981a5aa426790c237250.setContent(html_0db970bec46eff760a990e7168276769);
+            
+        
+
+        circle_marker_dcb4a28c4fc3b02fb82199e1273eb6d8.bindPopup(popup_33da40cb2891981a5aa426790c237250)
+        ;
+
+        
+    
+    
+            circle_marker_dcb4a28c4fc3b02fb82199e1273eb6d8.bindTooltip(
+                `<div>
+                     Helena, Montana (United States of America)<br>Mean Diurnal Temp. Range: 13.85 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e7f9e9b388d7d5df89210030e9359e03 = L.circleMarker(
+                [40.8199747915, -96.6800008563],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_562442d09d0fdba23fb3c9f1390d1eff);
+        
+    
+        var popup_6ec690b280ff3fb04f5075bb38d8fc65 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_68053f0d303e98e727c0325a417cf8a7 = $(`<div id="html_68053f0d303e98e727c0325a417cf8a7" style="width: 100.0%; height: 100.0%;">Lincoln, Nebraska (United States of America)<br>Mean Diurnal Temp. Range: 12.89 °C</div>`)[0];
+                popup_6ec690b280ff3fb04f5075bb38d8fc65.setContent(html_68053f0d303e98e727c0325a417cf8a7);
+            
+        
+
+        circle_marker_e7f9e9b388d7d5df89210030e9359e03.bindPopup(popup_6ec690b280ff3fb04f5075bb38d8fc65)
+        ;
+
+        
+    
+    
+            circle_marker_e7f9e9b388d7d5df89210030e9359e03.bindTooltip(
+                `<div>
+                     Lincoln, Nebraska (United States of America)<br>Mean Diurnal Temp. Range: 12.89 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_696c0c8dc1d57507ac020efdbaa2757b = L.circleMarker(
+                [32.3616021922, -86.2791886818],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_562442d09d0fdba23fb3c9f1390d1eff);
+        
+    
+        var popup_1a40ab58c76800bd0e8d916cb251891e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1ab17ce04bd065fd1e006762368a46b5 = $(`<div id="html_1ab17ce04bd065fd1e006762368a46b5" style="width: 100.0%; height: 100.0%;">Montgomery, Alabama (United States of America)<br>Mean Diurnal Temp. Range: 12.54 °C</div>`)[0];
+                popup_1a40ab58c76800bd0e8d916cb251891e.setContent(html_1ab17ce04bd065fd1e006762368a46b5);
+            
+        
+
+        circle_marker_696c0c8dc1d57507ac020efdbaa2757b.bindPopup(popup_1a40ab58c76800bd0e8d916cb251891e)
+        ;
+
+        
+    
+    
+            circle_marker_696c0c8dc1d57507ac020efdbaa2757b.bindTooltip(
+                `<div>
+                     Montgomery, Alabama (United States of America)<br>Mean Diurnal Temp. Range: 12.54 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_9d148c99711b4199dc1cc9ad93db7035 = L.circleMarker(
+                [44.2599715363, -72.5758132341],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_562442d09d0fdba23fb3c9f1390d1eff);
+        
+    
+        var popup_c0ec02bc0d998f0bd2030e565ff81eb0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3d1cae451d5d23d6911f6864726f01aa = $(`<div id="html_3d1cae451d5d23d6911f6864726f01aa" style="width: 100.0%; height: 100.0%;">Montpelier, Vermont (United States of America)<br>Mean Diurnal Temp. Range: 12.63 °C</div>`)[0];
+                popup_c0ec02bc0d998f0bd2030e565ff81eb0.setContent(html_3d1cae451d5d23d6911f6864726f01aa);
+            
+        
+
+        circle_marker_9d148c99711b4199dc1cc9ad93db7035.bindPopup(popup_c0ec02bc0d998f0bd2030e565ff81eb0)
+        ;
+
+        
+    
+    
+            circle_marker_9d148c99711b4199dc1cc9ad93db7035.bindTooltip(
+                `<div>
+                     Montpelier, Vermont (United States of America)<br>Mean Diurnal Temp. Range: 12.63 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_68048ecf27444e283fefaf54aa74d44f = L.circleMarker(
+                [35.4700429474, -97.5186835142],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_562442d09d0fdba23fb3c9f1390d1eff);
+        
+    
+        var popup_0fa14a80ae2ec81d9c59e0a9b58a5655 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ce74d406147538c5caefc51568aa17cc = $(`<div id="html_ce74d406147538c5caefc51568aa17cc" style="width: 100.0%; height: 100.0%;">Oklahoma City, Oklahoma (United States of America)<br>Mean Diurnal Temp. Range: 12.26 °C</div>`)[0];
+                popup_0fa14a80ae2ec81d9c59e0a9b58a5655.setContent(html_ce74d406147538c5caefc51568aa17cc);
+            
+        
+
+        circle_marker_68048ecf27444e283fefaf54aa74d44f.bindPopup(popup_0fa14a80ae2ec81d9c59e0a9b58a5655)
+        ;
+
+        
+    
+    
+            circle_marker_68048ecf27444e283fefaf54aa74d44f.bindTooltip(
+                `<div>
+                     Oklahoma City, Oklahoma (United States of America)<br>Mean Diurnal Temp. Range: 12.26 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_9544e965ceaf2661a5679d2c5499a949 = L.circleMarker(
+                [35.8187813507, -78.6446934425],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_562442d09d0fdba23fb3c9f1390d1eff);
+        
+    
+        var popup_93fda46793f739d81bbd005c3d885c27 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fb9742b08ebe451328891f13d9d3261e = $(`<div id="html_fb9742b08ebe451328891f13d9d3261e" style="width: 100.0%; height: 100.0%;">Raleigh, North Carolina (United States of America)<br>Mean Diurnal Temp. Range: 12.23 °C</div>`)[0];
+                popup_93fda46793f739d81bbd005c3d885c27.setContent(html_fb9742b08ebe451328891f13d9d3261e);
+            
+        
+
+        circle_marker_9544e965ceaf2661a5679d2c5499a949.bindPopup(popup_93fda46793f739d81bbd005c3d885c27)
+        ;
+
+        
+    
+    
+            circle_marker_9544e965ceaf2661a5679d2c5499a949.bindTooltip(
+                `<div>
+                     Raleigh, North Carolina (United States of America)<br>Mean Diurnal Temp. Range: 12.23 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a03a17cb897a783777dd9b4db14b542b = L.circleMarker(
+                [40.7750162954, -111.930051922],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_562442d09d0fdba23fb3c9f1390d1eff);
+        
+    
+        var popup_6040f1042bce708d53ccc38664fabb22 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6cda8d65a2ee6be86f0a577417561d13 = $(`<div id="html_6cda8d65a2ee6be86f0a577417561d13" style="width: 100.0%; height: 100.0%;">Salt Lake City, Utah (United States of America)<br>Mean Diurnal Temp. Range: 12.81 °C</div>`)[0];
+                popup_6040f1042bce708d53ccc38664fabb22.setContent(html_6cda8d65a2ee6be86f0a577417561d13);
+            
+        
+
+        circle_marker_a03a17cb897a783777dd9b4db14b542b.bindPopup(popup_6040f1042bce708d53ccc38664fabb22)
+        ;
+
+        
+    
+    
+            circle_marker_a03a17cb897a783777dd9b4db14b542b.bindTooltip(
+                `<div>
+                     Salt Lake City, Utah (United States of America)<br>Mean Diurnal Temp. Range: 12.81 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_89f54f27608a0822a912db2ae5352042 = L.circleMarker(
+                [30.4499876089, -84.2800342221],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_562442d09d0fdba23fb3c9f1390d1eff);
+        
+    
+        var popup_0be3c6281d2f410d16f000aa8226e070 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cabb8e6bd3f94753e8c70e333c09aa54 = $(`<div id="html_cabb8e6bd3f94753e8c70e333c09aa54" style="width: 100.0%; height: 100.0%;">Tallahassee, Florida (United States of America)<br>Mean Diurnal Temp. Range: 12.87 °C</div>`)[0];
+                popup_0be3c6281d2f410d16f000aa8226e070.setContent(html_cabb8e6bd3f94753e8c70e333c09aa54);
+            
+        
+
+        circle_marker_89f54f27608a0822a912db2ae5352042.bindPopup(popup_0be3c6281d2f410d16f000aa8226e070)
+        ;
+
+        
+    
+    
+            circle_marker_89f54f27608a0822a912db2ae5352042.bindTooltip(
+                `<div>
+                     Tallahassee, Florida (United States of America)<br>Mean Diurnal Temp. Range: 12.87 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_41485b5a435771880bc30bb6107c20c1 = L.circleMarker(
+                [39.0500053091, -95.6699849871],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_562442d09d0fdba23fb3c9f1390d1eff);
+        
+    
+        var popup_d039275a1c15b333ea71c8e064e55877 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7c2d275678eb6918e89fe639b4ab4f7e = $(`<div id="html_7c2d275678eb6918e89fe639b4ab4f7e" style="width: 100.0%; height: 100.0%;">Topeka, Kansas (United States of America)<br>Mean Diurnal Temp. Range: 12.42 °C</div>`)[0];
+                popup_d039275a1c15b333ea71c8e064e55877.setContent(html_7c2d275678eb6918e89fe639b4ab4f7e);
+            
+        
+
+        circle_marker_41485b5a435771880bc30bb6107c20c1.bindPopup(popup_d039275a1c15b333ea71c8e064e55877)
+        ;
+
+        
+    
+    
+            circle_marker_41485b5a435771880bc30bb6107c20c1.bindTooltip(
+                `<div>
+                     Topeka, Kansas (United States of America)<br>Mean Diurnal Temp. Range: 12.42 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            feature_group_562442d09d0fdba23fb3c9f1390d1eff.addTo(map_012bc75ad9b430a72542d620b93e691a);
+        
+    
+            var feature_group_79e779d3d09fa41d8f8ba55dad1ed210 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var circle_marker_381513f057ed49a43e36232b6adb65de = L.circleMarker(
+                [21.8794599241, -102.290413469],
+                {"bubblingMouseEvents": true, "color": "Red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "Red", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_79e779d3d09fa41d8f8ba55dad1ed210);
+        
+    
+        var popup_4ef3fd37fdb85ac56102263945bd9bf5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4757b237acff8d05abd404d7fb508ede = $(`<div id="html_4757b237acff8d05abd404d7fb508ede" style="width: 100.0%; height: 100.0%;">Aguascalientes City, Aguascalientes (Mexico)<br>Mean Diurnal Temp. Range: 18.04 °C</div>`)[0];
+                popup_4ef3fd37fdb85ac56102263945bd9bf5.setContent(html_4757b237acff8d05abd404d7fb508ede);
+            
+        
+
+        circle_marker_381513f057ed49a43e36232b6adb65de.bindPopup(popup_4ef3fd37fdb85ac56102263945bd9bf5)
+        ;
+
+        
+    
+    
+            circle_marker_381513f057ed49a43e36232b6adb65de.bindTooltip(
+                `<div>
+                     Aguascalientes City, Aguascalientes (Mexico)<br>Mean Diurnal Temp. Range: 18.04 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_6453ae36f8b2daf7232b18c388a35d23 = L.circleMarker(
+                [28.6449815053, -106.084982342],
+                {"bubblingMouseEvents": true, "color": "Red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "Red", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_79e779d3d09fa41d8f8ba55dad1ed210);
+        
+    
+        var popup_51485f66e55e6bcbc66a36d7e93522b0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b269bda03068354c631389f6ec87e53a = $(`<div id="html_b269bda03068354c631389f6ec87e53a" style="width: 100.0%; height: 100.0%;">Chihuahua, Chihuahua (Mexico)<br>Mean Diurnal Temp. Range: 16.22 °C</div>`)[0];
+                popup_51485f66e55e6bcbc66a36d7e93522b0.setContent(html_b269bda03068354c631389f6ec87e53a);
+            
+        
+
+        circle_marker_6453ae36f8b2daf7232b18c388a35d23.bindPopup(popup_51485f66e55e6bcbc66a36d7e93522b0)
+        ;
+
+        
+    
+    
+            circle_marker_6453ae36f8b2daf7232b18c388a35d23.bindTooltip(
+                `<div>
+                     Chihuahua, Chihuahua (Mexico)<br>Mean Diurnal Temp. Range: 16.22 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_123086303c601246dab2ffc7509f2c09 = L.circleMarker(
+                [17.5499739776, -99.5000096047],
+                {"bubblingMouseEvents": true, "color": "Red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "Red", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_79e779d3d09fa41d8f8ba55dad1ed210);
+        
+    
+        var popup_f8f37a120e95a63b3bd9a3301a603796 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d88c03135facae23f4fd669e9b0cca7b = $(`<div id="html_d88c03135facae23f4fd669e9b0cca7b" style="width: 100.0%; height: 100.0%;">Chilpancingo, Guerrero (Mexico)<br>Mean Diurnal Temp. Range: 15.34 °C</div>`)[0];
+                popup_f8f37a120e95a63b3bd9a3301a603796.setContent(html_d88c03135facae23f4fd669e9b0cca7b);
+            
+        
+
+        circle_marker_123086303c601246dab2ffc7509f2c09.bindPopup(popup_f8f37a120e95a63b3bd9a3301a603796)
+        ;
+
+        
+    
+    
+            circle_marker_123086303c601246dab2ffc7509f2c09.bindTooltip(
+                `<div>
+                     Chilpancingo, Guerrero (Mexico)<br>Mean Diurnal Temp. Range: 15.34 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5cb8ed247059692e9e4c6f05ca48a0b3 = L.circleMarker(
+                [23.7199591258, -99.1299805113],
+                {"bubblingMouseEvents": true, "color": "Red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "Red", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_79e779d3d09fa41d8f8ba55dad1ed210);
+        
+    
+        var popup_24597edabcdf4620b6f82b1e34e1d246 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a0c52ce64101c0d4e699ca8d00d9451d = $(`<div id="html_a0c52ce64101c0d4e699ca8d00d9451d" style="width: 100.0%; height: 100.0%;">Ciudad Victoria, Tamaulipas (Mexico)<br>Mean Diurnal Temp. Range: 14.82 °C</div>`)[0];
+                popup_24597edabcdf4620b6f82b1e34e1d246.setContent(html_a0c52ce64101c0d4e699ca8d00d9451d);
+            
+        
+
+        circle_marker_5cb8ed247059692e9e4c6f05ca48a0b3.bindPopup(popup_24597edabcdf4620b6f82b1e34e1d246)
+        ;
+
+        
+    
+    
+            circle_marker_5cb8ed247059692e9e4c6f05ca48a0b3.bindTooltip(
+                `<div>
+                     Ciudad Victoria, Tamaulipas (Mexico)<br>Mean Diurnal Temp. Range: 14.82 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ae2c4fdfcb9782eeb2169da9a2556fbd = L.circleMarker(
+                [19.2299747914, -103.720010418],
+                {"bubblingMouseEvents": true, "color": "Red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "Red", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_79e779d3d09fa41d8f8ba55dad1ed210);
+        
+    
+        var popup_9720771a0e6f70067b8a3abac2528f0b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_03bb2fb5fce9d6990181d061af5228b4 = $(`<div id="html_03bb2fb5fce9d6990181d061af5228b4" style="width: 100.0%; height: 100.0%;">Colima, Colima (Mexico)<br>Mean Diurnal Temp. Range: 15.59 °C</div>`)[0];
+                popup_9720771a0e6f70067b8a3abac2528f0b.setContent(html_03bb2fb5fce9d6990181d061af5228b4);
+            
+        
+
+        circle_marker_ae2c4fdfcb9782eeb2169da9a2556fbd.bindPopup(popup_9720771a0e6f70067b8a3abac2528f0b)
+        ;
+
+        
+    
+    
+            circle_marker_ae2c4fdfcb9782eeb2169da9a2556fbd.bindTooltip(
+                `<div>
+                     Colima, Colima (Mexico)<br>Mean Diurnal Temp. Range: 15.59 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_7496cebaf2ef5e8fed87a64598994754 = L.circleMarker(
+                [24.8299947296, -107.379967897],
+                {"bubblingMouseEvents": true, "color": "Red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "Red", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_79e779d3d09fa41d8f8ba55dad1ed210);
+        
+    
+        var popup_bc1aa65830c0fb4c9e3ffc986297b0ca = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_12d69833949c5c2ceeee502f700f4e99 = $(`<div id="html_12d69833949c5c2ceeee502f700f4e99" style="width: 100.0%; height: 100.0%;">Culiacán, Sinaloa (Mexico)<br>Mean Diurnal Temp. Range: 16.61 °C</div>`)[0];
+                popup_bc1aa65830c0fb4c9e3ffc986297b0ca.setContent(html_12d69833949c5c2ceeee502f700f4e99);
+            
+        
+
+        circle_marker_7496cebaf2ef5e8fed87a64598994754.bindPopup(popup_bc1aa65830c0fb4c9e3ffc986297b0ca)
+        ;
+
+        
+    
+    
+            circle_marker_7496cebaf2ef5e8fed87a64598994754.bindTooltip(
+                `<div>
+                     Culiacán, Sinaloa (Mexico)<br>Mean Diurnal Temp. Range: 16.61 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_7dcb61b0b88073d48fe09e78d3e82c5e = L.circleMarker(
+                [24.0311029246, -104.67002995],
+                {"bubblingMouseEvents": true, "color": "Red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "Red", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_79e779d3d09fa41d8f8ba55dad1ed210);
+        
+    
+        var popup_d0a7972669a7e1eda618fe844e64855f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_380ea2b74d4fb84447f24f3160d3ad0f = $(`<div id="html_380ea2b74d4fb84447f24f3160d3ad0f" style="width: 100.0%; height: 100.0%;">Durango, Durango (Mexico)<br>Mean Diurnal Temp. Range: 19.74 °C</div>`)[0];
+                popup_d0a7972669a7e1eda618fe844e64855f.setContent(html_380ea2b74d4fb84447f24f3160d3ad0f);
+            
+        
+
+        circle_marker_7dcb61b0b88073d48fe09e78d3e82c5e.bindPopup(popup_d0a7972669a7e1eda618fe844e64855f)
+        ;
+
+        
+    
+    
+            circle_marker_7dcb61b0b88073d48fe09e78d3e82c5e.bindTooltip(
+                `<div>
+                     Durango, Durango (Mexico)<br>Mean Diurnal Temp. Range: 19.74 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ee9f3c79ada2f4bec18067caf9e4ef5c = L.circleMarker(
+                [20.6700160919, -103.330034222],
+                {"bubblingMouseEvents": true, "color": "Red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "Red", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_79e779d3d09fa41d8f8ba55dad1ed210);
+        
+    
+        var popup_70641c2097d131971d9983462d1a4306 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ab90611d1179abe4761e2f02534dca5d = $(`<div id="html_ab90611d1179abe4761e2f02534dca5d" style="width: 100.0%; height: 100.0%;">Guadalajara, Jalisco (Mexico)<br>Mean Diurnal Temp. Range: 17.00 °C</div>`)[0];
+                popup_70641c2097d131971d9983462d1a4306.setContent(html_ab90611d1179abe4761e2f02534dca5d);
+            
+        
+
+        circle_marker_ee9f3c79ada2f4bec18067caf9e4ef5c.bindPopup(popup_70641c2097d131971d9983462d1a4306)
+        ;
+
+        
+    
+    
+            circle_marker_ee9f3c79ada2f4bec18067caf9e4ef5c.bindTooltip(
+                `<div>
+                     Guadalajara, Jalisco (Mexico)<br>Mean Diurnal Temp. Range: 17.00 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_dc5082a35e958497624d2115cb40aee2 = L.circleMarker(
+                [29.0988814484, -110.954064984],
+                {"bubblingMouseEvents": true, "color": "Red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "Red", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_79e779d3d09fa41d8f8ba55dad1ed210);
+        
+    
+        var popup_7b9ee34ccdb758c09ab3cf3651f62b4c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6bf87c702f930fe5fc97512252666186 = $(`<div id="html_6bf87c702f930fe5fc97512252666186" style="width: 100.0%; height: 100.0%;">Hermosillo, Sonora (Mexico)<br>Mean Diurnal Temp. Range: 17.18 °C</div>`)[0];
+                popup_7b9ee34ccdb758c09ab3cf3651f62b4c.setContent(html_6bf87c702f930fe5fc97512252666186);
+            
+        
+
+        circle_marker_dc5082a35e958497624d2115cb40aee2.bindPopup(popup_7b9ee34ccdb758c09ab3cf3651f62b4c)
+        ;
+
+        
+    
+    
+            circle_marker_dc5082a35e958497624d2115cb40aee2.bindTooltip(
+                `<div>
+                     Hermosillo, Sonora (Mexico)<br>Mean Diurnal Temp. Range: 17.18 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_6bb175294e175e8f5ad9e9a418d2a7b1 = L.circleMarker(
+                [32.6499825226, -115.480016115],
+                {"bubblingMouseEvents": true, "color": "Red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "Red", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_79e779d3d09fa41d8f8ba55dad1ed210);
+        
+    
+        var popup_e27d8c068e7bfb83e8d2ff9f458a5629 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_763570f63a2c519dc598bb3ad2d3a059 = $(`<div id="html_763570f63a2c519dc598bb3ad2d3a059" style="width: 100.0%; height: 100.0%;">Mexicali, Baja California (Mexico)<br>Mean Diurnal Temp. Range: 15.92 °C</div>`)[0];
+                popup_e27d8c068e7bfb83e8d2ff9f458a5629.setContent(html_763570f63a2c519dc598bb3ad2d3a059);
+            
+        
+
+        circle_marker_6bb175294e175e8f5ad9e9a418d2a7b1.bindPopup(popup_e27d8c068e7bfb83e8d2ff9f458a5629)
+        ;
+
+        
+    
+    
+            circle_marker_6bb175294e175e8f5ad9e9a418d2a7b1.bindTooltip(
+                `<div>
+                     Mexicali, Baja California (Mexico)<br>Mean Diurnal Temp. Range: 15.92 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ad3ce71fde73ed91d64e09ae939aa53c = L.circleMarker(
+                [19.7333807566, -101.189493044],
+                {"bubblingMouseEvents": true, "color": "Red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "Red", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_79e779d3d09fa41d8f8ba55dad1ed210);
+        
+    
+        var popup_2786712b150ad1eca0b0b98fd1dabbda = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_aded725618f71dbd41bfb2d0954b9525 = $(`<div id="html_aded725618f71dbd41bfb2d0954b9525" style="width: 100.0%; height: 100.0%;">Morelia, Michoacán (Mexico)<br>Mean Diurnal Temp. Range: 17.29 °C</div>`)[0];
+                popup_2786712b150ad1eca0b0b98fd1dabbda.setContent(html_aded725618f71dbd41bfb2d0954b9525);
+            
+        
+
+        circle_marker_ad3ce71fde73ed91d64e09ae939aa53c.bindPopup(popup_2786712b150ad1eca0b0b98fd1dabbda)
+        ;
+
+        
+    
+    
+            circle_marker_ad3ce71fde73ed91d64e09ae939aa53c.bindTooltip(
+                `<div>
+                     Morelia, Michoacán (Mexico)<br>Mean Diurnal Temp. Range: 17.29 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_74b4df3339c9268d7f47762115c73317 = L.circleMarker(
+                [17.0826898386, -96.6699497902],
+                {"bubblingMouseEvents": true, "color": "Red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "Red", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_79e779d3d09fa41d8f8ba55dad1ed210);
+        
+    
+        var popup_a035bd3caeafd493bd2b3a9df466730c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e77ee027a54ff8d123c3475b80a54b1a = $(`<div id="html_e77ee027a54ff8d123c3475b80a54b1a" style="width: 100.0%; height: 100.0%;">Oaxaca de Juárez, Oaxaca (Mexico)<br>Mean Diurnal Temp. Range: 17.96 °C</div>`)[0];
+                popup_a035bd3caeafd493bd2b3a9df466730c.setContent(html_e77ee027a54ff8d123c3475b80a54b1a);
+            
+        
+
+        circle_marker_74b4df3339c9268d7f47762115c73317.bindPopup(popup_a035bd3caeafd493bd2b3a9df466730c)
+        ;
+
+        
+    
+    
+            circle_marker_74b4df3339c9268d7f47762115c73317.bindTooltip(
+                `<div>
+                     Oaxaca de Juárez, Oaxaca (Mexico)<br>Mean Diurnal Temp. Range: 17.96 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_95d6db1d789ab400e3989392d9315578 = L.circleMarker(
+                [19.0499599395, -98.2000372739],
+                {"bubblingMouseEvents": true, "color": "Red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "Red", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_79e779d3d09fa41d8f8ba55dad1ed210);
+        
+    
+        var popup_06c22b1ea201f65c2eddc272ec074aa2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7283d8ec110ac0f520ba6b48d915ec3f = $(`<div id="html_7283d8ec110ac0f520ba6b48d915ec3f" style="width: 100.0%; height: 100.0%;">Puebla Garcia, Puebla (Mexico)<br>Mean Diurnal Temp. Range: 16.56 °C</div>`)[0];
+                popup_06c22b1ea201f65c2eddc272ec074aa2.setContent(html_7283d8ec110ac0f520ba6b48d915ec3f);
+            
+        
+
+        circle_marker_95d6db1d789ab400e3989392d9315578.bindPopup(popup_06c22b1ea201f65c2eddc272ec074aa2)
+        ;
+
+        
+    
+    
+            circle_marker_95d6db1d789ab400e3989392d9315578.bindTooltip(
+                `<div>
+                     Puebla Garcia, Puebla (Mexico)<br>Mean Diurnal Temp. Range: 16.56 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5e40491acd7e3e0d498b8f445b410726 = L.circleMarker(
+                [20.6300185333, -100.379981732],
+                {"bubblingMouseEvents": true, "color": "Red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "Red", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_79e779d3d09fa41d8f8ba55dad1ed210);
+        
+    
+        var popup_40a530b32b94bd31c5b4e04613c53a12 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_53cdb5372a614d2fb76a0c8d76f5acb2 = $(`<div id="html_53cdb5372a614d2fb76a0c8d76f5acb2" style="width: 100.0%; height: 100.0%;">Querétaro, Querétaro (Mexico)<br>Mean Diurnal Temp. Range: 16.35 °C</div>`)[0];
+                popup_40a530b32b94bd31c5b4e04613c53a12.setContent(html_53cdb5372a614d2fb76a0c8d76f5acb2);
+            
+        
+
+        circle_marker_5e40491acd7e3e0d498b8f445b410726.bindPopup(popup_40a530b32b94bd31c5b4e04613c53a12)
+        ;
+
+        
+    
+    
+            circle_marker_5e40491acd7e3e0d498b8f445b410726.bindTooltip(
+                `<div>
+                     Querétaro, Querétaro (Mexico)<br>Mean Diurnal Temp. Range: 16.35 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_87f377189fb4fb353bc965c266942af3 = L.circleMarker(
+                [22.1699762156, -100.999995567],
+                {"bubblingMouseEvents": true, "color": "Red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "Red", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_79e779d3d09fa41d8f8ba55dad1ed210);
+        
+    
+        var popup_28546662462627d077490256729e590e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_270120e70fdca60fe6715a623d57c69c = $(`<div id="html_270120e70fdca60fe6715a623d57c69c" style="width: 100.0%; height: 100.0%;">San Luis Potosí, San Luis Potosí (Mexico)<br>Mean Diurnal Temp. Range: 18.33 °C</div>`)[0];
+                popup_28546662462627d077490256729e590e.setContent(html_270120e70fdca60fe6715a623d57c69c);
+            
+        
+
+        circle_marker_87f377189fb4fb353bc965c266942af3.bindPopup(popup_28546662462627d077490256729e590e)
+        ;
+
+        
+    
+    
+            circle_marker_87f377189fb4fb353bc965c266942af3.bindTooltip(
+                `<div>
+                     San Luis Potosí, San Luis Potosí (Mexico)<br>Mean Diurnal Temp. Range: 18.33 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_fbe5e629c851eec11c2b8a0003059f0b = L.circleMarker(
+                [21.5053914581, -104.879991294],
+                {"bubblingMouseEvents": true, "color": "Red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "Red", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_79e779d3d09fa41d8f8ba55dad1ed210);
+        
+    
+        var popup_cdaa5e77ec671a118f016fd9fcfeaec0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7f584c5ba1b23df401f4c7d3f0d8bc51 = $(`<div id="html_7f584c5ba1b23df401f4c7d3f0d8bc51" style="width: 100.0%; height: 100.0%;">Tepic, Nayarit (Mexico)<br>Mean Diurnal Temp. Range: 15.35 °C</div>`)[0];
+                popup_cdaa5e77ec671a118f016fd9fcfeaec0.setContent(html_7f584c5ba1b23df401f4c7d3f0d8bc51);
+            
+        
+
+        circle_marker_fbe5e629c851eec11c2b8a0003059f0b.bindPopup(popup_cdaa5e77ec671a118f016fd9fcfeaec0)
+        ;
+
+        
+    
+    
+            circle_marker_fbe5e629c851eec11c2b8a0003059f0b.bindTooltip(
+                `<div>
+                     Tepic, Nayarit (Mexico)<br>Mean Diurnal Temp. Range: 15.35 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f59f9ba58dcf3085679094dc9e331b88 = L.circleMarker(
+                [19.3303820994, -99.6699992287],
+                {"bubblingMouseEvents": true, "color": "Red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "Red", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_79e779d3d09fa41d8f8ba55dad1ed210);
+        
+    
+        var popup_1ffddd9ec0cd30376604b2c2cec53a66 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b5288e30e4c55c14cd3f337479a480a8 = $(`<div id="html_b5288e30e4c55c14cd3f337479a480a8" style="width: 100.0%; height: 100.0%;">Toluca, México (Mexico)<br>Mean Diurnal Temp. Range: 17.09 °C</div>`)[0];
+                popup_1ffddd9ec0cd30376604b2c2cec53a66.setContent(html_b5288e30e4c55c14cd3f337479a480a8);
+            
+        
+
+        circle_marker_f59f9ba58dcf3085679094dc9e331b88.bindPopup(popup_1ffddd9ec0cd30376604b2c2cec53a66)
+        ;
+
+        
+    
+    
+            circle_marker_f59f9ba58dcf3085679094dc9e331b88.bindTooltip(
+                `<div>
+                     Toluca, México (Mexico)<br>Mean Diurnal Temp. Range: 17.09 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_4ca0b74cc5a2627acf108c370be1aeea = L.circleMarker(
+                [16.7499969675, -93.1500096047],
+                {"bubblingMouseEvents": true, "color": "Red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "Red", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_79e779d3d09fa41d8f8ba55dad1ed210);
+        
+    
+        var popup_40ee06efd2008243405c29f1d38cfe89 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_03eb26d1407de241fa83c9bcd300ef64 = $(`<div id="html_03eb26d1407de241fa83c9bcd300ef64" style="width: 100.0%; height: 100.0%;">Tuxtla Gutiérrez, Chiapas (Mexico)<br>Mean Diurnal Temp. Range: 14.56 °C</div>`)[0];
+                popup_40ee06efd2008243405c29f1d38cfe89.setContent(html_03eb26d1407de241fa83c9bcd300ef64);
+            
+        
+
+        circle_marker_4ca0b74cc5a2627acf108c370be1aeea.bindPopup(popup_40ee06efd2008243405c29f1d38cfe89)
+        ;
+
+        
+    
+    
+            circle_marker_4ca0b74cc5a2627acf108c370be1aeea.bindTooltip(
+                `<div>
+                     Tuxtla Gutiérrez, Chiapas (Mexico)<br>Mean Diurnal Temp. Range: 14.56 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_51881a1037873d0136616d967bc69511 = L.circleMarker(
+                [39.1638484894, -119.766395306],
+                {"bubblingMouseEvents": true, "color": "Red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "Red", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_79e779d3d09fa41d8f8ba55dad1ed210);
+        
+    
+        var popup_fd76b792dd8a6f8fcfdd33c117eb4815 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3a1a6d5f6646c4f94eee538bda9160b7 = $(`<div id="html_3a1a6d5f6646c4f94eee538bda9160b7" style="width: 100.0%; height: 100.0%;">Carson City, Nevada (United States of America)<br>Mean Diurnal Temp. Range: 17.85 °C</div>`)[0];
+                popup_fd76b792dd8a6f8fcfdd33c117eb4815.setContent(html_3a1a6d5f6646c4f94eee538bda9160b7);
+            
+        
+
+        circle_marker_51881a1037873d0136616d967bc69511.bindPopup(popup_fd76b792dd8a6f8fcfdd33c117eb4815)
+        ;
+
+        
+    
+    
+            circle_marker_51881a1037873d0136616d967bc69511.bindTooltip(
+                `<div>
+                     Carson City, Nevada (United States of America)<br>Mean Diurnal Temp. Range: 17.85 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_22b7d54e67653f47794e491c21a83528 = L.circleMarker(
+                [39.7391880484, -104.984015952],
+                {"bubblingMouseEvents": true, "color": "Red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "Red", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_79e779d3d09fa41d8f8ba55dad1ed210);
+        
+    
+        var popup_ee716a2644303e06a661b1813a15ddeb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fa1ea263caf60855cb8e1ce0de0003c9 = $(`<div id="html_fa1ea263caf60855cb8e1ce0de0003c9" style="width: 100.0%; height: 100.0%;">Denver, Colorado (United States of America)<br>Mean Diurnal Temp. Range: 15.37 °C</div>`)[0];
+                popup_ee716a2644303e06a661b1813a15ddeb.setContent(html_fa1ea263caf60855cb8e1ce0de0003c9);
+            
+        
+
+        circle_marker_22b7d54e67653f47794e491c21a83528.bindPopup(popup_ee716a2644303e06a661b1813a15ddeb)
+        ;
+
+        
+    
+    
+            circle_marker_22b7d54e67653f47794e491c21a83528.bindTooltip(
+                `<div>
+                     Denver, Colorado (United States of America)<br>Mean Diurnal Temp. Range: 15.37 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_3d448df3217479dac2ada08c0f7bca26 = L.circleMarker(
+                [33.5399798778, -112.069991701],
+                {"bubblingMouseEvents": true, "color": "Red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "Red", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_79e779d3d09fa41d8f8ba55dad1ed210);
+        
+    
+        var popup_9f74928ba1d71d0ad9c201649066ce28 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9af1af0e6187d3c039cd6a3c5ea6d339 = $(`<div id="html_9af1af0e6187d3c039cd6a3c5ea6d339" style="width: 100.0%; height: 100.0%;">Phoenix, Arizona (United States of America)<br>Mean Diurnal Temp. Range: 14.57 °C</div>`)[0];
+                popup_9f74928ba1d71d0ad9c201649066ce28.setContent(html_9af1af0e6187d3c039cd6a3c5ea6d339);
+            
+        
+
+        circle_marker_3d448df3217479dac2ada08c0f7bca26.bindPopup(popup_9f74928ba1d71d0ad9c201649066ce28)
+        ;
+
+        
+    
+    
+            circle_marker_3d448df3217479dac2ada08c0f7bca26.bindTooltip(
+                `<div>
+                     Phoenix, Arizona (United States of America)<br>Mean Diurnal Temp. Range: 14.57 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ae197a3fe7ae8edabdd99dffa8e9dc2c = L.circleMarker(
+                [38.5750213817, -121.470038088],
+                {"bubblingMouseEvents": true, "color": "Red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "Red", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_79e779d3d09fa41d8f8ba55dad1ed210);
+        
+    
+        var popup_9fa4c09b2cd54bb1ee9e1970d48d5a9f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8d44c4cd84b2bc3c1d3b9c49ea10cf0f = $(`<div id="html_8d44c4cd84b2bc3c1d3b9c49ea10cf0f" style="width: 100.0%; height: 100.0%;">Sacramento, California (United States of America)<br>Mean Diurnal Temp. Range: 14.16 °C</div>`)[0];
+                popup_9fa4c09b2cd54bb1ee9e1970d48d5a9f.setContent(html_8d44c4cd84b2bc3c1d3b9c49ea10cf0f);
+            
+        
+
+        circle_marker_ae197a3fe7ae8edabdd99dffa8e9dc2c.bindPopup(popup_9fa4c09b2cd54bb1ee9e1970d48d5a9f)
+        ;
+
+        
+    
+    
+            circle_marker_ae197a3fe7ae8edabdd99dffa8e9dc2c.bindTooltip(
+                `<div>
+                     Sacramento, California (United States of America)<br>Mean Diurnal Temp. Range: 14.16 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_69e25807a26a478f19a1a8c5ece08eca = L.circleMarker(
+                [35.6869289338, -105.937239422],
+                {"bubblingMouseEvents": true, "color": "Red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "Red", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_79e779d3d09fa41d8f8ba55dad1ed210);
+        
+    
+        var popup_036f8be2d0b90dffa3bf0a6dadc941d8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_35b449f8ec19b5b01eb1456288320ca9 = $(`<div id="html_35b449f8ec19b5b01eb1456288320ca9" style="width: 100.0%; height: 100.0%;">Santa Fe, New Mexico (United States of America)<br>Mean Diurnal Temp. Range: 14.74 °C</div>`)[0];
+                popup_036f8be2d0b90dffa3bf0a6dadc941d8.setContent(html_35b449f8ec19b5b01eb1456288320ca9);
+            
+        
+
+        circle_marker_69e25807a26a478f19a1a8c5ece08eca.bindPopup(popup_036f8be2d0b90dffa3bf0a6dadc941d8)
+        ;
+
+        
+    
+    
+            circle_marker_69e25807a26a478f19a1a8c5ece08eca.bindTooltip(
+                `<div>
+                     Santa Fe, New Mexico (United States of America)<br>Mean Diurnal Temp. Range: 14.74 °C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            feature_group_79e779d3d09fa41d8f8ba55dad1ed210.addTo(map_012bc75ad9b430a72542d620b93e691a);
+        
+    
+            var layer_control_5391b1cf026f5444ff22805a103d522f_layers = {
+                base_layers : {
+                    "https://server.arcgisonline.com/arcgis/rest/services/world_imagery/mapserver/tile/{z}/{y}/{x}" : tile_layer_2d47ec6592fb3991fccc8b96901d9800,
+                },
+                overlays :  {
+                    "\u003cspan style=\"color: cornflowerblue; font-size:large\"\u003eLow (\u003c 10\u00b0C)\u003c/span\u003e" : feature_group_a5db9518917af138ee3507c00287a647,
+                    "\u003cspan style=\"color: limeGreen; font-size:large\"\u003eModerate (10-12\u00b0C)\u003c/span\u003e" : feature_group_b2f182bb7f671e56b83ffb9f69c242d0,
+                    "\u003cspan style=\"color: orange; font-size:large\"\u003eHigh (12-14\u00b0C)\u003c/span\u003e" : feature_group_562442d09d0fdba23fb3c9f1390d1eff,
+                    "\u003cspan style=\"color: Red; font-size:large\"\u003eVery High (\u003e 14\u00b0C)\u003c/span\u003e" : feature_group_79e779d3d09fa41d8f8ba55dad1ed210,
+                },
+            };
+            let layer_control_5391b1cf026f5444ff22805a103d522f = L.control.layers(
+                layer_control_5391b1cf026f5444ff22805a103d522f_layers.base_layers,
+                layer_control_5391b1cf026f5444ff22805a103d522f_layers.overlays,
+                {
+  "position": "topright",
+  "collapsed": false,
+  "autoZIndex": true,
+}
+            ).addTo(map_012bc75ad9b430a72542d620b93e691a);
+
+        
+</script>
+</html>

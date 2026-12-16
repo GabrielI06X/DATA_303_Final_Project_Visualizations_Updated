@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<!-- Source for centering https://www.quora.com/How-do-I-center-an-iframe-in-HTML -->
+<html>
+    <head>
+        <title>DATA 303 Final Project -- Gabriel Imholte, Hannah Daniel, Michael Robic</title>
+    </head>
+    <body>
+        <h1 style="text-align: center;">DATA 303 Final Project -- Gabriel Imholte, Hannah Daniel, Michael Robic</h1>
+        <h2  style="text-align: center;"> Question: How does weather vary across time and space in North America?</h2>
+        <div style = 'width:750px;margin: 0 auto;'>
+            <p style="text-align: center">In order to answer this question, we retrieved a massive <a href ='https://www.kaggle.com/datasets/guillemservera/global-daily-climate-data/versions/20?resource=download' target="_blank">
+                climate dataset</a> from Kaggle. From this dataset we retrieved a massive time series of data (daily_weather.parquet)
+                that contains a time series of weather data for cities globally with some records dating as far back as 1833 when available.
+                From this dataset we utilized maximum and minimum temperature, average temperature, wind speed, rain depth, and snow depth to create three
+                visualizations for time and three visualizations for space, painting a complete picture. Additionally, there is a secondary dataset (cities.csv) containing the 
+                names of the cities as they correspond to their country, weather station in daily_weather.parquet, and location geographically, which was merged
+                with the core dataset for each visualization to provide geographic context to data and to filter by nation/continent.<br>
+                <br>
+                We also used an additional dataset displaying <a href ='https://www.kaggle.com/datasets/ucsandiego/carbon-dioxide' target="_blank">atmospheric carbon dioxide data</a>
+                per year in combination with the main dataset in order to display a relationship between atmospheric carbon and temperature increases over time.</p>
+        </div>
+
+        <br>
+        <br>
+        <br>
+        <h2  style="text-align: center;"> Part 1: Spatial Trends</h2>
+        <br>
+
+
+        <h4 style="text-align: center;">Map Displaying North American Cities and their Average Daily Temperature Range</h4>
+        <center> 
+            <iframe src="Images\NA_DTR_map.html", width="900 px", height="600px" style="margin-left: auto; margin-right: auto"></iframe>
+        </center>
+        <br>
+        <div style = 'width:750px;margin: 0 auto;'>
+            <p style="text-align: center"> This map shows the average diurnal temperature ranges measured at weather stations across North America.
+                 Diurnal temperature range (DTR) is the difference between the minimum and maximum temperature per day and shows us how daily
+                  shifts in temperature differ regionally. This visualization shows a larger amount of ‘very high’ DTR around the western half of North America,
+                   specifically deserts and high altitude regions. This is most likely due to extreme solar heating by day and rapid heat loss by night causing 
+                   large daily temperature fluctuations. The western half of North America tends to have more ‘moderate’ DTR’s most probably due to increased 
+                   vegetation and forests causing more humidity and moisture which narrow the gap between daytime and nighttime temperatures. </p>
+        </div>
+        <br>
+        <br>
+    
+
+        <h4 style="text-align: center;">Relationship Between Snow Depth and Latitude over Time Within the US and Across North America</h4>
+        <center> 
+            <iframe src="Images\snow_trend.html", width="900 px", height="650px" style="margin-left: auto; margin-right: auto"></iframe>
+        </center>
+        <br>
+        <div style = 'width:750px;margin: 0 auto;'>
+            <p style="text-align: center"> Another geographic trend that is important to consider in addition to temperature is also the snow depth, as while temperature
+                can lead to heat stroke symptoms in the summer, the lack of available transportation introduced with snow combined with the cold temperatures introduces a winter
+            threat as well. This visualization relates the amount of snowfall versus latitude over all of North America over all available data. Here, despite the large time range, the general
+            pattern remains consistent over the years, where snowfall rarely exceeds 50mm below 40 degrees north, while fanning into upwards from ~50-400mm for most cities above 40
+            degrees North. This thus places cities above 40 degrees North, and especially those in Canada, at particular risk for snow and thus cold hazards on a regular basis, while those around the 40 degrees North mark still have to consider
+            relatively minor amounts of snow in comparison (Something to note: Mexico has some anomalously high snowfall data, which may be due to the location of the weather station i.e. 
+            mountains)</p>
+        </div>
+        <br>
+        <br>
+
+
+        <h4 style="text-align: center;">North America Average Wind Speed</h4>
+        <h3 style="text-align: center;">Tableau Visualization Available <a href ="https://public.tableau.com/app/profile/hannah.daniel2790/viz/shared/47ZM9KX2D" target="_blank"    >
+            HERE</a></h3>
+        <div style = 'width:750px;margin: 0 auto;'>
+            <p style="text-align: center">This map shows the average wind speed over time measured at weather stations across North America between 1973 and 2023. 
+                The colors of the dots represent ‘wind anomaly’, how much the average wind speed that year compares to the overall average wind speed at that location over
+                 the entire observation period. Some stations only begin to record wind speed data at later years which is why the amount of weather station dots increases
+                  over time. The visualization shows that over time, wind speeds have slowed down relative to their multi-year average at each location. This wind stilling 
+                  could be a result of an increase in urban expansion and tall buildings as well as shifting atmospheric circulation and variable climate patterns.  </p>
+        </div>
+        <br>
+        <br>
+
+
+        <br>
+        <br>
+        <br>
+        <h2  style="text-align: center;"> Part 2: Temporal Trends</h2>
+        <br>
+
+
+        <h4 style="text-align:center;">Number of Days over 32°C Per Year in US State Capitals by Region, 2000-2022</h4>
+        <center> 
+            <iframe src="Images\heat_days_final.html", width="1050px", height="900px" style="margin-left: auto; margin-right: auto"></iframe>
+        </center>
+        <br>
+        <div style = 'width:750px;margin: 0 auto;'>
+            <p style="text-align: center"> This figure shows how the number of days above 32°C (90°F) changed in US state capitals from 2000 to 2022, 
+                with each capital compared to its own 2000-2009 average so that hotter and cooler cities can be shown on the same scale. All four regions 
+                trend upward, with the South increasing the most at about 7.8 more hot days per decade, followed by the Northeast and West at about 4.8 and 
+                4.7 and the Midwest at about 3.4. The increase is widespread, since 43 of the 49 capitals averaged more hot days in 2013-2022 than in 2000-2009, 
+                and Southern capitals averaged about 9 more hot days per year over that period. The regional averages also show that extreme heat comes in bursts, 
+                such as 2012 in the Midwest, when capitals averaged about 30 more hot days than their baseline, which is far above the overall trend for that year. 
+                Together, this suggests that extreme heat has become more common in state capitals across the country over the last two decades. The increase has 
+                been largest in the South, where capitals already had the most hot days. Since each capital is represented by one weather station, these results describe 
+                state capitals rather than entire states.</p>
+        </div>
+        <br>
+        <br>
+
+
+        <h4 style="text-align:center;">Relationship between Average Yearly USA Temperature and CO2 over time in US from 1973-2017</h4>
+        <center> 
+            <iframe src="Images\carbon_trend.html", width="850 px", height="600px" style="margin-left: auto; margin-right: auto"></iframe>
+        </center>
+        <br>
+        <div style = 'width:750px;margin: 0 auto;'>
+            <p style="text-align: center"> Building on the previous figure, this graph compares the relationship between  temperature and carbon dioxide in the atmosphere
+                over the years, with years being represented by color. Firstly, this graph reinforces the conclusion that extreme heat has become more common over the years, as the
+                temperature increases as the years move on, with the coolest year from 2010-2017 roughly matching the hottest year from 1973-1989. Additionally, this graph also linearly
+                correlates CO2 and temperature over time with an R-Squared of 0.49, which shows a moderate association between the two. This corroborates general knowledge that CO2,
+                as a greenhouse gas, is trapping heat in our atmosphere as its concentration rises, and additional variance may be explained by a more complete model using other greenhouse
+                gases not incorporated such as methane among other factors. Overall, this shows that temperature and CO2 concentration have increased with one another over time, with
+                effects being felt across the United States.
+            </p>
+        </div>
+        <br>
+        <br>
+
+
+        <h4 style="text-align:center;">Heavy Rain Days Per Year in US State Capitals in 2000-2009 vs 2013-2022</h4>
+        <center> 
+            <iframe src="Images\heavy_rain_final.html", width="1050 px", height="1400px" style="margin-left: auto; margin-right: auto"></iframe>
+        </center>
+        <br>
+        <div style = 'width:750px;margin: 0 auto;'>
+            <p style="text-align: center"> Lastly, this figure compares the average number of days per year with at least 25.4 mm (1 in.) of rain in each state capital 
+                between 2000-2009 and 2013-2022. Heavy rain days increased in 39 of the 49 capitals, with a median increase of about 0.7 days per year, so most 
+                capitals are seeing slightly more heavy rain days than they did in the early 2000s. The South had both the most heavy rain days and the largest average
+                 increase, going from about 12.1 to 13.8 days per year, while the Northeast was the only region with a small average decrease, led by Augusta, Concord, 
+                 and Albany. Along with the extreme heat figure, this shows that Southern capitals are seeing increases in both extreme heat and heavy rain, which 
+                 suggests that both types of extreme weather in this analysis are becoming more frequent in that region. Since heavy rain days are rare, small changes 
+                 for individual capitals may reflect normal year-to-year variation.</p>
+        </div>
+        <br>
+        <br>
+
+
+        <br>
+        <br>
+        <br>
+         <h2  style="text-align: center;"> Conclusion</h2>
+        <div style = 'width:750px;margin: 0 auto;'>
+            <p style="text-align: center"> With these figures, we have outlined spatial patterns in temperature, snowfall, and wind speed across North America. Then,
+                with this context, we have shown how temperature and precipitation is generally increasing over time across the vast majority of these locations. Lastly, 
+                we have asserted that temperature is increasing over time along with CO2, corroborating the well-known theory of global warming via the input of greenhouse gases.
+                Thus, the takeaway is that climate is becoming more and more extreme over time, presumably due in-part due to greenhouse gases due to the combination of the correlation
+                study shown here and well-tested scientific theory (see <a href = 'https://www.climate.gov/news-features/understanding-climate/climate-change-atmospheric-carbon-dioxide'  target="_blank"> HERE</a>),
+                and thus action needs to be taken immediately to curb the worsening conditions of the world and the following widespread environmental damage.</p>
+            </p>
+        </div>
+        <br>
+        <br>
+        <br>
+        <h3  style="text-align: center;"> References</h3>
+        <div style = 'width:800px;margin: 0 auto;'>
+            <p>Kaggle Weather Dataset: <a href =https://www.kaggle.com/datasets/guillemservera/global-daily-climate-data?resource=download  target="_blank"> https://www.kaggle.com/datasets/guillemservera/global-daily-climate-data?resource=download </a><br>
+                Atmospheric CO2 Dataset: <a href = 'https://www.kaggle.com/datasets/ucsandiego/carbon-dioxide'  target="_blank">https://www.kaggle.com/datasets/ucsandiego/carbon-dioxide</a><br>
+                NOAA Description of CO2 as a Greenhouse Gas: <a href = 'https://www.climate.gov/news-features/understanding-climate/climate-change-atmospheric-carbon-dioxide'  target="_blank">https://www.climate.gov/news-features/understanding-climate/climate-change-atmospheric-carbon-dioxide</a></p>
+            </div>
+    </body>
+</html>
